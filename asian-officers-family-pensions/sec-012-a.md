@@ -1,0 +1,2 @@
+# 12A. Equalization of funds for past members
+Where an Asian officer who ceases to have this Act applied to him as a result of his election that the Widows' and Children's Pensions Act (Cap. 195) shall apply to him has made contributions which are not repayable to him under the provisions of this Act, there shall be transferred from the Fund to the Consolidated Fund a capital sum which in the opinion of an actuary approved by the President is actuarially attributable to the contributions retained by the Fund in respect of such officer.
