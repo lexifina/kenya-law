@@ -1,0 +1,2 @@
+# 42.- Money in hands of trustees under powers of settlements
+Where, under any instrument coming into operation either before or after the commencement of this Act, money is in the hands of trustees, and is liable to be laid out in the purchase of land to be made subject to the trusts declared by that instrument, then, in addition to any powers of dealing therewith which the trustees have independently of this Act, they may, at their option, invest or apply the money as if it were capital money arising by exercise of a trust for sale of land.

@@ -1,0 +1,2 @@
+# 55.- Powers of court where trustees for sale refuse to exercise powers
+If trustees for sale of land refuse to sell or to exercise any of the powers conferred by this Act, or any requisite consent cannot be obtained, any person interested may apply to the court for a vesting order or other order for giving effect to the proposed transaction or for an order directing the trustees for sale to give effect thereto, and the court may make such order as it thinks fit.

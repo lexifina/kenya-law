@@ -1,0 +1,2 @@
+# 58.- Saving
+Nothing contained in this Act shall in any way prejudice or affect the rules of Mohammedan law relating to Wakf or the operation of the Registration of Titles Act (Cap. 281), and the provisions of this Act shall in respect of land registered under the Registration of Titles Act only take effect if and so far and in such manner as provided for by that Act or so far as not inconsistent therewith.
