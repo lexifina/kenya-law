@@ -1,0 +1,2 @@
+# hcontainer_1
+IN EXERCISE of the powers conferred by section 13 (2) of the Income Tax Act, the Minister for Finance provides that the remuneration payable by the Panafrican Paper Mills (E.A.) Limited to Orient Paper and Industries Limited of India, in accordance with an Agreement dated 23rd September, 1994, for Know-How, Technical Services and Management, between Orient Paper and Industries Limited and Panafrican Paper Mills (E.A.) Limited, shall be exempt from the provisions of the Act for a period of five (5) years commencing from the 1st July,1994.
