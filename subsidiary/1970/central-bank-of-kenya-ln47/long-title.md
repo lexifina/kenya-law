@@ -1,0 +1,2 @@
+# Long title
+IN EXERCISE of the powers conferred by subsection (2) of section 22 of the Central Bank of Kenya Act, the Minister for Finance acting on the recommendation of the Central Bank of Kenya hereby determines that in addition to the description of banknotes specified under Legal Notice No. 252 of 1966, the Central Bank of Kenya may issue banknotes of all denominations incorporating the inscription "First President of Kenya Mzee Jomo Kenyatta".
