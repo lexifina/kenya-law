@@ -1,8 +1,8 @@
 # EMPLOYMENT ACT
 
-Act No. 11 of 2007 · Kenya Law version of 2007-11-09 · <https://new.kenyalaw.org/akn/ke/act/2007/11>
+Act No. 11 of 2007 · Kenya Law version of 2014-12-08 · <https://new.kenyalaw.org/akn/ke/act/2007/11>
 
-Read from the Internet Archive copy https://web.archive.org/web/20260112164910id_/https://new.kenyalaw.org/akn/ke/act/2007/11/eng@2007-11-09.
+Read from the Internet Archive copy https://web.archive.org/web/20260212215512id_/https://new.kenyalaw.org/akn/ke/act/2007/11/eng@2014-12-08.
 
 | File | Provision |
 | --- | --- |
