@@ -1,13 +1,13 @@
 # COMPANIES ACT
 
-Act No. 17 of 2015 · Kenya Law version of 2015-09-18 · <https://new.kenyalaw.org/akn/ke/act/2015/17>
+Act No. 17 of 2015 · Kenya Law version of 2017-01-01 · <https://new.kenyalaw.org/akn/ke/act/2015/17>
 
-Read from the Internet Archive copy https://web.archive.org/web/20250715221618id_/https://new.kenyalaw.org/akn/ke/act/2015/17/eng@2015-09-18.
+Read from the Internet Archive copy https://web.archive.org/web/20251027173158id_/https://new.kenyalaw.org/akn/ke/act/2015/17/eng@2017-01-01.
 
 | File | Provision |
 | --- | --- |
 | [long-title.md](long-title.md) | Long title |
-| [sec-001.md](sec-001.md) | 1. Short title and commencement. |
+| [sec-001.md](sec-001.md) | 1. Short title and commencement |
 | [sec-002.md](sec-002.md) | 2. Objects of this Act |
 | [sec-003.md](sec-003.md) | 3. Interpretation of provisions of this Act |
 | [sec-004.md](sec-004.md) | 4. Provisions supplementing definition of "holding company" in section 3 |
@@ -75,6 +75,7 @@ Read from the Internet Archive copy https://web.archive.org/web/20250715221618id
 | [sec-066.md](sec-066.md) | 66. Effect of change of name |
 | [sec-067.md](sec-067.md) | 67. Company to display its company name etc |
 | [sec-068.md](sec-068.md) | 68. Minor variations in form of name |
+| [text.md](text.md) | text |
 | [sec-069.md](sec-069.md) | 69. How companies may alter their status |
 | [sec-070.md](sec-070.md) | 70. Conversion of private company to public company |
 | [sec-071.md](sec-071.md) | 71. Requirement as to share capital |
@@ -98,6 +99,7 @@ Read from the Internet Archive copy https://web.archive.org/web/20250715221618id
 | [sec-089.md](sec-089.md) | 89. Conversion of public company into private and unlimited company |
 | [sec-090.md](sec-090.md) | 90. Registrar not to register conversion unless application for registration complies with prescribed requirements |
 | [sec-091.md](sec-091.md) | 91. Registrar to issue certificate of incorporation on registration of conversion |
+| [text-2.md](text-2.md) | text |
 | [sec-092.md](sec-092.md) | 92. How persons become members of company |
 | [sec-093.md](sec-093.md) | 93. Company to keep register of members |
 | [sec-094.md](sec-094.md) | 94. Company to keep register of members of its registered office |
@@ -293,7 +295,7 @@ Read from the Internet Archive copy https://web.archive.org/web/20250715221618id
 | [sec-284.md](sec-284.md) | 284. Persons entitled to receive notice of general meetings |
 | [sec-285.md](sec-285.md) | 285. Contents of notices of general meetings |
 | [sec-286.md](sec-286.md) | 286. Offence for company to fail to comply with section 281, 282, 283, 284 or 285 |
-| [sec-287.md](sec-287.md) | 287. Resolution requiring special notice |
+| [sec-287.md](sec-287.md) | 287. Resolution requiring special notice. |
 | [sec-288.md](sec-288.md) | 288. Accidental failure to give notice of resolution or general meeting |
 | [sec-289.md](sec-289.md) | 289. Power of members to require circulation of statements |
 | [sec-290.md](sec-290.md) | 290. Duty of company to circulate members' statements |
@@ -350,7 +352,7 @@ Read from the Internet Archive copy https://web.archive.org/web/20250715221618id
 | [sec-341.md](sec-341.md) | 341. Exception to pre-emption right; issue for non-cash consideration |
 | [sec-342.md](sec-342.md) | 342. Exception to preemption right: securities held under employees' share scheme |
 | [sec-343.md](sec-343.md) | 343. Exception to preemption right: securities held under employees' share scheme |
-| [sec-344.md](sec-344.md) | 344. Exclusion of requirements by private companies |
+| [sec-344.md](sec-344.md) | 344. Exclusion of requirements by private companies. |
 | [sec-345.md](sec-345.md) | 345. Exclusion of pre-emption right: articles conferring corresponding right |
 | [sec-346.md](sec-346.md) | 346. Disapplication of pre-emption rights: private company with only one class of shares |
 | [sec-347.md](sec-347.md) | 347. Disapplication of pre-emption rights: directors acting under general authorisation |
@@ -385,7 +387,7 @@ Read from the Internet Archive copy https://web.archive.org/web/20250715221618id
 | [sec-376.md](sec-376.md) | 376. Agreement for transfer of non-cash asset: requirement of approval by members |
 | [sec-377.md](sec-377.md) | 377. Copy of resolution to be lodged with Registrar |
 | [sec-378.md](sec-378.md) | 378. Modification of provisions in relation to company whose conversion into a public company has been registered |
-| [sec-379.md](sec-379.md) | 379. Agreement for transfer of non-cash asset; effect of contravention |
+| [sec-379.md](sec-379.md) | 379. Agreement for transfer of non-cash inset; effect of contravention |
 | [sec-380.md](sec-380.md) | 380. Liability of subsequent holders of shares |
 | [sec-381.md](sec-381.md) | 381. Power of Court to grant relief |
 | [sec-382.md](sec-382.md) | 382. Offence to contravene section 368 or 373 |
@@ -447,7 +449,7 @@ Read from the Internet Archive copy https://web.archive.org/web/20250715221618id
 | [sec-438.md](sec-438.md) | 438. Employer's charges and other rights of recovery |
 | [sec-439.md](sec-439.md) | 439. Rights as executor, administrator or trustee |
 | [sec-440.md](sec-440.md) | 440. Meaning of "financial assistance" for purposes of this Part |
-| [sec-441.md](sec-441.md) | 441. Assistance by public company for acquisition of shares in its private holding company |
+| [sec-441.md](sec-441.md) | 441. Assistance by public company for acquisition of shares in its private holding company. |
 | [sec-442.md](sec-442.md) | 442. Assistance for acquisition of shares in public company |
 | [sec-443.md](sec-443.md) | 443. Assistance by public company for acquisition of shares in its private holding company |
 | [sec-444.md](sec-444.md) | 444. Offence to give prohibited assistance |
@@ -495,7 +497,7 @@ Read from the Internet Archive copy https://web.archive.org/web/20250715221618id
 | [sec-486.md](sec-486.md) | 486. Distributions to be made only out of profits available for the purpose |
 | [sec-487.md](sec-487.md) | 487. Net asset restriction on distributions by public companies |
 | [sec-488.md](sec-488.md) | 488. Justification of distribution by reference to relevant financial statements |
-| [sec-489.md](sec-489.md) | 489. Successive distribution etc by reference to the same financial statements. |
+| [sec-489.md](sec-489.md) | 489. Successive distribution etc by reference to the same financial statements |
 | [sec-490.md](sec-490.md) | 490. Treatment of development costs |
 | [sec-491.md](sec-491.md) | 491. Determination of profit or loss in respect of asset where records incomplete |
 | [sec-492.md](sec-492.md) | 492. Distribution in kind: determination of amount |
@@ -976,8 +978,8 @@ Read from the Internet Archive copy https://web.archive.org/web/20250715221618id
 | [sec-967.md](sec-967.md) | 967. Court to fix date for transfer of undertaking etc of transferor company |
 | [sec-968.md](sec-968.md) | 968. Liability of transferee companies for each other's defaults |
 | [sec-969.md](sec-969.md) | 969. Companies not formed under companies legislation can be registered under this Act |
-| [sec-970.md](sec-970.md) | 970. Regulations providing for registration of companies to which section 983 applies |
-| [sec-971.md](sec-971.md) | 971. Provisions of this Act may be applied to unregistered companies |
+| [sec-970.md](sec-970.md) | 970. Regulations providing for registration of companies to which section 983 applies. |
+| [sec-971.md](sec-971.md) | 971. Provisions of this Act may be applied to unregistered companies. |
 | [sec-972.md](sec-972.md) | 972. Application of this Part to certain existing companies |
 | [sec-973.md](sec-973.md) | 973. Interpretation: Part XXXVII |
 | [sec-974.md](sec-974.md) | 974. When foreign company may carry on business in Kenya. |
@@ -1042,7 +1044,7 @@ Read from the Internet Archive copy https://web.archive.org/web/20250715221618id
 | [sch-002-sec-001.md](sch-002-sec-001.md) | 1. Misfeasance or breach of any fiduciary or other duty |
 | [sch-002-sec-002.md](sch-002-sec-002.md) | 2. Misapplication or improper retention of money |
 | [sch-002-sec-003.md](sch-002-sec-003.md) | 3. Responsibility for company entering into debt avoidance transaction |
-| [sch-002-sec-004.md](sch-002-sec-004.md) | 4. Responsibility of the director or secretary for any failure by the company to comply |
+| [sch-002-sec-004.md](sch-002-sec-004.md) | 4. |
 | [sch-002-sec-005.md](sch-002-sec-005.md) | 5. Responsibility for company failing to comply with provisions of this Act relating to financial statements and directors' reports |
 | [sch-002-sec-006.md](sch-002-sec-006.md) | 6. Responsibility for the causes of company's insolvency |
 | [sch-002-sec-007.md](sch-002-sec-007.md) | 7. Responsibility to supply goods or services already paid for |
