@@ -1,8 +1,8 @@
 # COMPANIES ACT
 
-Act No. 17 of 2015 · Kenya Law version of 2017-05-04 · <https://new.kenyalaw.org/akn/ke/act/2015/17>
+Act No. 17 of 2015 · Kenya Law version of 2017-05-16 · <https://new.kenyalaw.org/akn/ke/act/2015/17>
 
-Read from the Internet Archive copy https://web.archive.org/web/20251027170736id_/https://new.kenyalaw.org/akn/ke/act/2015/17/eng@2017-05-04.
+Read from the Internet Archive copy https://web.archive.org/web/20251027180128id_/https://new.kenyalaw.org/akn/ke/act/2015/17/eng@2017-05-16.
 
 | File | Provision |
 | --- | --- |
@@ -75,6 +75,7 @@ Read from the Internet Archive copy https://web.archive.org/web/20251027170736id
 | [sec-066.md](sec-066.md) | 66. Effect of change of name |
 | [sec-067.md](sec-067.md) | 67. Company to display its company name etc |
 | [sec-068.md](sec-068.md) | 68. Minor variations in form of name |
+| [text.md](text.md) | text |
 | [sec-069.md](sec-069.md) | 69. How companies may alter their status |
 | [sec-070.md](sec-070.md) | 70. Conversion of private company to public company |
 | [sec-071.md](sec-071.md) | 71. Requirement as to share capital |
@@ -98,6 +99,7 @@ Read from the Internet Archive copy https://web.archive.org/web/20251027170736id
 | [sec-089.md](sec-089.md) | 89. Conversion of public company into private and unlimited company |
 | [sec-090.md](sec-090.md) | 90. Registrar not to register conversion unless application for registration complies with prescribed requirements |
 | [sec-091.md](sec-091.md) | 91. Registrar to issue certificate of incorporation on registration of conversion |
+| [text-2.md](text-2.md) | text |
 | [sec-092.md](sec-092.md) | 92. How persons become members of company |
 | [sec-093.md](sec-093.md) | 93. Company to keep register of members |
 | [sec-094.md](sec-094.md) | 94. Company to keep register of members of its registered office |
@@ -130,7 +132,7 @@ Read from the Internet Archive copy https://web.archive.org/web/20251027170736id
 | [sec-121.md](sec-121.md) | 121. Exercise of rights if shares held on behalf of others: members' requests |
 | [sec-122.md](sec-122.md) | 122. Persons who are connected with a director for purposes of this Part |
 | [sec-123.md](sec-123.md) | 123. Members of a director's family |
-| [sec-124.md](sec-124.md) | 124. When a director connected with a body corporate for purposes of this Part. |
+| [sec-124.md](sec-124.md) | 124. When a director connected with a body corporate for purposes of this Part |
 | [sec-125.md](sec-125.md) | 125. When a director is to be regarded as controlling a body corporate for purposes of this Part |
 | [sec-126.md](sec-126.md) | 126. When bodies corporate are to be treated as being associated for purposes of this Part |
 | [sec-127.md](sec-127.md) | 127. References to company's constitution |
@@ -783,7 +785,7 @@ Read from the Internet Archive copy https://web.archive.org/web/20251027170736id
 | [sec-774.md](sec-774.md) | 774. Statutory auditor to be independent |
 | [sec-775.md](sec-775.md) | 775. Effect of lack of independence of statutory auditor |
 | [sec-776.md](sec-776.md) | 776. Effect of appointment of a partnership as statutory auditor |
-| [sec-777.md](sec-777.md) | 777. Appropriate qualifications for appointment as a statutory auditor |
+| [sec-777.md](sec-777.md) | 777. Appropriate qualifications for appointment as a statutory auditor No. 15 of 2008 |
 | [sec-778.md](sec-778.md) | 778. Power of Cabinet Secretary to recognise qualifications of foreign auditors for purposes of this Act |
 | [sec-779.md](sec-779.md) | 779. Cabinet Secretary's power to require eligible person to provide certain information |
 | [sec-780.md](sec-780.md) | 780. Application to Court by company member for order under section 796 |
