@@ -1,8 +1,8 @@
 # COMPANIES ACT
 
-Act No. 17 of 2015 · Kenya Law version of 2017-05-16 · <https://new.kenyalaw.org/akn/ke/act/2015/17>
+Act No. 17 of 2015 · Kenya Law version of 2017-08-16 · <https://new.kenyalaw.org/akn/ke/act/2015/17>
 
-Read from the Internet Archive copy https://web.archive.org/web/20251027180128id_/https://new.kenyalaw.org/akn/ke/act/2015/17/eng@2017-05-16.
+Read from the Internet Archive copy https://web.archive.org/web/20251027173327id_/https://new.kenyalaw.org/akn/ke/act/2015/17/eng@2017-08-16.
 
 | File | Provision |
 | --- | --- |
@@ -75,7 +75,6 @@ Read from the Internet Archive copy https://web.archive.org/web/20251027180128id
 | [sec-066.md](sec-066.md) | 66. Effect of change of name |
 | [sec-067.md](sec-067.md) | 67. Company to display its company name etc |
 | [sec-068.md](sec-068.md) | 68. Minor variations in form of name |
-| [text.md](text.md) | text |
 | [sec-069.md](sec-069.md) | 69. How companies may alter their status |
 | [sec-070.md](sec-070.md) | 70. Conversion of private company to public company |
 | [sec-071.md](sec-071.md) | 71. Requirement as to share capital |
@@ -99,7 +98,6 @@ Read from the Internet Archive copy https://web.archive.org/web/20251027180128id
 | [sec-089.md](sec-089.md) | 89. Conversion of public company into private and unlimited company |
 | [sec-090.md](sec-090.md) | 90. Registrar not to register conversion unless application for registration complies with prescribed requirements |
 | [sec-091.md](sec-091.md) | 91. Registrar to issue certificate of incorporation on registration of conversion |
-| [text-2.md](text-2.md) | text |
 | [sec-092.md](sec-092.md) | 92. How persons become members of company |
 | [sec-093.md](sec-093.md) | 93. Company to keep register of members |
 | [sec-094.md](sec-094.md) | 94. Company to keep register of members of its registered office |
@@ -352,7 +350,7 @@ Read from the Internet Archive copy https://web.archive.org/web/20251027180128id
 | [sec-341.md](sec-341.md) | 341. Exception to pre-emption right; issue for non-cash consideration |
 | [sec-342.md](sec-342.md) | 342. Exception to preemption right: securities held under employees' share scheme |
 | [sec-343.md](sec-343.md) | 343. Exception to preemption right: securities held under employees' share scheme |
-| [sec-344.md](sec-344.md) | 344. Exclusion of requirements by private companies |
+| [sec-344.md](sec-344.md) | 344. |
 | [sec-345.md](sec-345.md) | 345. Exclusion of pre-emption right: articles conferring corresponding right |
 | [sec-346.md](sec-346.md) | 346. Disapplication of pre-emption rights: private company with only one class of shares |
 | [sec-347.md](sec-347.md) | 347. Disapplication of pre-emption rights: directors acting under general authorisation |
@@ -449,7 +447,7 @@ Read from the Internet Archive copy https://web.archive.org/web/20251027180128id
 | [sec-438.md](sec-438.md) | 438. Employer's charges and other rights of recovery |
 | [sec-439.md](sec-439.md) | 439. Rights as executor, administrator or trustee |
 | [sec-440.md](sec-440.md) | 440. Meaning of "financial assistance" for purposes of this Part |
-| [sec-441.md](sec-441.md) | 441. Assistance by public company for acquisition of shares in its private holding company |
+| [sec-441.md](sec-441.md) | 441. |
 | [sec-442.md](sec-442.md) | 442. Assistance for acquisition of shares in public company |
 | [sec-443.md](sec-443.md) | 443. Assistance by public company for acquisition of shares in its private holding company |
 | [sec-444.md](sec-444.md) | 444. Offence to give prohibited assistance |
@@ -785,7 +783,7 @@ Read from the Internet Archive copy https://web.archive.org/web/20251027180128id
 | [sec-774.md](sec-774.md) | 774. Statutory auditor to be independent |
 | [sec-775.md](sec-775.md) | 775. Effect of lack of independence of statutory auditor |
 | [sec-776.md](sec-776.md) | 776. Effect of appointment of a partnership as statutory auditor |
-| [sec-777.md](sec-777.md) | 777. Appropriate qualifications for appointment as a statutory auditor No. 15 of 2008 |
+| [sec-777.md](sec-777.md) | 777. Appropriate qualifications for appointment as a statutory auditor |
 | [sec-778.md](sec-778.md) | 778. Power of Cabinet Secretary to recognise qualifications of foreign auditors for purposes of this Act |
 | [sec-779.md](sec-779.md) | 779. Cabinet Secretary's power to require eligible person to provide certain information |
 | [sec-780.md](sec-780.md) | 780. Application to Court by company member for order under section 796 |
@@ -804,7 +802,7 @@ Read from the Internet Archive copy https://web.archive.org/web/20251027180128id
 | [sec-793.md](sec-793.md) | 793. Production of documents and evidence to inspector appointed by the Court |
 | [sec-794.md](sec-794.md) | 794. Obstruction of inspectors appointed by Court to be contempt of Court |
 | [sec-795.md](sec-795.md) | 795. Power of inspector appointed by Court to apply to Court to conduct examination of person |
-| [sec-796.md](sec-796.md) | 796. Power of Court to obtain information from former inspectors etc. |
+| [sec-796.md](sec-796.md) | 796. Power of Court to obtain information from former inspectp\or etc. |
 | [sec-797.md](sec-797.md) | 797. Inspector appointed by the Court to submit reports to the Court |
 | [sec-798.md](sec-798.md) | 798. Power of Director of Public Prosecutions to bring prosecution for offences disclosed by inspectors' report |
 | [sec-799.md](sec-799.md) | 799. Expenses of investigation of company's affairs |
@@ -977,16 +975,16 @@ Read from the Internet Archive copy https://web.archive.org/web/20251027180128id
 | [sec-966.md](sec-966.md) | 966. Power of the Court to convene meeting of members or creditors of existing transferee company |
 | [sec-967.md](sec-967.md) | 967. Court to fix date for transfer of undertaking etc of transferor company |
 | [sec-968.md](sec-968.md) | 968. Liability of transferee companies for each other's defaults |
-| [sec-969.md](sec-969.md) | 969. Companies not formed under companies legislation can be registered under this Act |
-| [sec-970.md](sec-970.md) | 970. Regulations providing for registration of companies to which section 983 applies |
-| [sec-971.md](sec-971.md) | 971. Provisions of this Act may be applied to unregistered companies |
-| [sec-972.md](sec-972.md) | 972. Application of this Part to certain existing companies |
+| [sec-969.md](sec-969.md) | 969. |
+| [sec-970.md](sec-970.md) | 970. |
+| [sec-971.md](sec-971.md) | 971. |
+| [sec-972.md](sec-972.md) | 972. |
 | [sec-973.md](sec-973.md) | 973. Interpretation: Part XXXVII |
 | [sec-974.md](sec-974.md) | 974. When foreign company may carry on business in Kenya. |
 | [sec-975.md](sec-975.md) | 975. Application for registration of foreign companies |
 | [sec-976.md](sec-976.md) | 976. Requirements with respect to names of foreign companies |
 | [sec-977.md](sec-977.md) | 977. Foreign company can be registered under alternative name under which it will carry on business in Kenya |
-| [sec-978.md](sec-978.md) | 978. Registrar to issue certificate of registration on change of name of registered foreign company |
+| [sec-978.md](sec-978.md) | 978. Registrar to issue certificate of compliance on change of name of registered foreign company |
 | [sec-979.md](sec-979.md) | 979. Foreign company required to have local representative |
 | [sec-980.md](sec-980.md) | 980. Appointment and termination of appointment of local representation |
 | [sec-981.md](sec-981.md) | 981. Liability of local representative |
@@ -1005,7 +1003,7 @@ Read from the Internet Archive copy https://web.archive.org/web/20251027180128id
 | [sec-994.md](sec-994.md) | 994. Registrar to keep Foreign Companies Register |
 | [sec-995.md](sec-995.md) | 995. Power of Cabinet Secretary to make foreign companies regulations |
 | [sec-996.md](sec-996.md) | 996. Liability of officers who are in default |
-| [sec-997.md](sec-997.md) | 997. Application of section 1010 to bodies other than companies |
+| [sec-997.md](sec-997.md) | 997. Application of section 996 to bodies other than companies |
 | [sec-998.md](sec-998.md) | 998. Proceedings against unincorporated bodies |
 | [sec-999.md](sec-999.md) | 999. Legal professional privilege |
 | [sec-1000.md](sec-1000.md) | 1000. Production and inspection of documents if offence suspected |
@@ -1044,7 +1042,7 @@ Read from the Internet Archive copy https://web.archive.org/web/20251027180128id
 | [sch-002-sec-001.md](sch-002-sec-001.md) | 1. Misfeasance or breach of any fiduciary or other duty |
 | [sch-002-sec-002.md](sch-002-sec-002.md) | 2. Misapplication or improper retention of money |
 | [sch-002-sec-003.md](sch-002-sec-003.md) | 3. Responsibility for company entering into debt avoidance transaction |
-| [sch-002-sec-004.md](sch-002-sec-004.md) | 4. |
+| [sch-002-sec-004.md](sch-002-sec-004.md) | 4. Responsibility of the director or secretary for any failure by the company to comply |
 | [sch-002-sec-005.md](sch-002-sec-005.md) | 5. Responsibility for company failing to comply with provisions of this Act relating to financial statements and directors' reports |
 | [sch-002-sec-006.md](sch-002-sec-006.md) | 6. Responsibility for the causes of company's insolvency |
 | [sch-002-sec-007.md](sch-002-sec-007.md) | 7. Responsibility to supply goods or services already paid for |
