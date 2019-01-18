@@ -1,0 +1,2 @@
+# Long title
+An Act of Parliament to make provision for parental responsibility, fostering, adoption, custody, maintenance, guardianship, care and protection of children; to make provision for the administration of children's institutions; to give effect to the principles of the Convention on the Rights of the Child and the African Charter on the Rights and Welfare of the Child and for connected purposes
