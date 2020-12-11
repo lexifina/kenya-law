@@ -1,8 +1,8 @@
 # EMPLOYMENT ACT
 
-Act No. 11 of 2007 · Kenya Law version of 2019-11-07 · <https://new.kenyalaw.org/akn/ke/act/2007/11>
+Act No. 11 of 2007 · Kenya Law version of 2020-12-11 · <https://new.kenyalaw.org/akn/ke/act/2007/11>
 
-Read from the Internet Archive copy https://web.archive.org/web/20260113151352id_/https://new.kenyalaw.org/akn/ke/act/2007/11/eng@2019-11-07.
+Read from the Internet Archive copy https://web.archive.org/web/20260212124814id_/https://new.kenyalaw.org/akn/ke/act/2007/11/eng@2020-12-11.
 
 | File | Provision |
 | --- | --- |
@@ -38,7 +38,7 @@ Read from the Internet Archive copy https://web.archive.org/web/20260113151352id
 | [sec-029.md](sec-029.md) | 29. Maternity leave |
 | [sec-030.md](sec-030.md) | 30. Sick leave |
 | [sec-031.md](sec-031.md) | 31. Housing |
-| [sec-031-a.md](sec-031-a.md) | 31A. Payment to the National Housing Development Fund |
+| [sec-031-a.md](sec-031-a.md) | 31A. Deleted |
 | [sec-032.md](sec-032.md) | 32. Water |
 | [sec-033.md](sec-033.md) | 33. Food |
 | [sec-034.md](sec-034.md) | 34. Medical attention |
