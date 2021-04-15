@@ -1,8 +1,8 @@
 # EMPLOYMENT ACT
 
-Act No. 11 of 2007 · Kenya Law version of 2020-12-11 · <https://new.kenyalaw.org/akn/ke/act/2007/11>
+Act No. 11 of 2007 · Kenya Law version of 2021-04-15 · <https://new.kenyalaw.org/akn/ke/act/2007/11>
 
-Read from the Internet Archive copy https://web.archive.org/web/20260212124814id_/https://new.kenyalaw.org/akn/ke/act/2007/11/eng@2020-12-11.
+Read from the Internet Archive copy https://web.archive.org/web/20260212085808id_/https://new.kenyalaw.org/akn/ke/act/2007/11/eng@2021-04-15.
 
 | File | Provision |
 | --- | --- |
@@ -23,9 +23,9 @@ Read from the Internet Archive copy https://web.archive.org/web/20260212124814id
 | [sec-014.md](sec-014.md) | 14. Reasonably accessible document or collective agreement |
 | [sec-015.md](sec-015.md) | 15. Informing employees of their rights |
 | [sec-016.md](sec-016.md) | 16. Enforcement |
-| [sec-017.md](sec-017.md) | 17. Payment, disposal and recovery of wages, allowamces, etc. |
+| [sec-017.md](sec-017.md) | 17. Payment, disposal and recovery of wages, allowances, etc. |
 | [sec-018.md](sec-018.md) | 18. When wages or salaries due |
-| [sec-019.md](sec-019.md) | 19. Deduction of Wages |
+| [sec-019.md](sec-019.md) | 19. Deduction of wages |
 | [sec-020.md](sec-020.md) | 20. Itemised pay statement |
 | [sec-021.md](sec-021.md) | 21. Statement of statutory deductions |
 | [sec-022.md](sec-022.md) | 22. Power to amend provisions on pay and statements of deductions |
@@ -36,6 +36,7 @@ Read from the Internet Archive copy https://web.archive.org/web/20260212124814id
 | [sec-027.md](sec-027.md) | 27. Hours of work |
 | [sec-028.md](sec-028.md) | 28. Annual leave |
 | [sec-029.md](sec-029.md) | 29. Maternity leave |
+| [sec-029-a.md](sec-029-a.md) | 29A. Pre-adoptive leave |
 | [sec-030.md](sec-030.md) | 30. Sick leave |
 | [sec-031.md](sec-031.md) | 31. Housing |
 | [sec-031-a.md](sec-031-a.md) | 31A. Deleted |
