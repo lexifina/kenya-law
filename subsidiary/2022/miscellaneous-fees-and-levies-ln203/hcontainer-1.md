@@ -1,0 +1,2 @@
+# hcontainer_1
+IN EXERCISE of the powers conferred by section 5 (4) of the Miscellaneous Fees and Levies Act, 2016, the Commissioner-General adjusts for inflation the specific rates of export levy set out in the schedule in accordance with the formula specified in Part III of the First Schedule to the Act, and takes into account the average rate of inflation for the 2021/2022 financial year of six decimal three per centum (6.3%). Legal Notice No. 177 of 2022 is revoked.
