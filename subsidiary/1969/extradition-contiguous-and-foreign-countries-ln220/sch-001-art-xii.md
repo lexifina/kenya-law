@@ -1,0 +1,3 @@
+# Article XII
+The extradition shall not take place unless the evidence be found sufficient, according to the laws of the State applied to, either to justify the committal of the prisoners for trial, in case the crime has been committed in the territory of the said State, or to prove that the prisoner is the identical person convicted by the Courts of the State which makes the requisition, and that the crime of which he has been convicted is one in respect of which extradition could, at the time of such conviction, have been granted by the State applied to.
+The fugitive criminal shall not be surrendered until the expiration of fifteen days from the date of his being committed to prison to await his surrender.

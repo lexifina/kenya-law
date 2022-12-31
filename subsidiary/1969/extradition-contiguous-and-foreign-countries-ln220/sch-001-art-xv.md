@@ -1,0 +1,2 @@
+# Article XV
+All articles seized which were in the possession of the person to be surrendered, at the time of his apprehension, shall, if the competent authority of the State applied to for the extradition has ordered the delivery thereof, be given up when the extradition takes place, and the said delivery shall extend not merely to the stolen articles, but to everything that may serve as a proof of the crime.
