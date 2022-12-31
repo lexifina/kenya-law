@@ -1,0 +1,6 @@
+# hcontainer_1
+The Cabinet Secretary responsible for Finance directs that the lump sum retirement benefits received by 83 employees who retired under the 50 year rule with effect from 1st September, 2005, 38 who voluntarily opted to retire with effect from 1st July, 2005 and 253 who were retrenched with effect from 1st July, 2006 from the Kenya Broadcasting Corporation under the Staff Rationalization Programme, approved by the Government on 4th May, 2006, shall be exempt from the provisions of the Act:
+Provided that—
+(a) the exemption shall not apply to other pension benefits paid to such employees;
+(b) an employee who has been retired or retrenched shall not be eligible for re-employment with the Kenya Broadcasting Corporation, in any capacity or under any terms whatsoever before the expiry of three (3) years from the date of such retirement or retrenchment;
+(c) the Kenya Broadcasting Corporation shall, in addition to complying with any directions that the Commissioner of Income Tax may give, furnish the Commissioner, in respect of every retiring or retrenched employee, with the name, date of retirement or retrenchment from the Kenya Broadcasting Corporation, the amount paid and a copy of the letter to the employee confirming such retirement or retrenchment.
