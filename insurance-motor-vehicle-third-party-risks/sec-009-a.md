@@ -1,0 +1,3 @@
+# 9A. Provision with regard to foreign vehicles.
+(1) Notwithstanding the provisions of section 5, where there is in existence in respect of any motor vehicle a valid certificate issued under any law in force in any country specified by the Cabinet Secretary by notice in the Gazette, no person using that motor vehicle on any road in Kenya shall be required to produce a policy of insurance or a security in respect of third party risks required under section 4.
+(2) It shall be the duty of the person to whom the provisions of this section apply to give such information as he may be required to give to, or on behalf of, the Commissioner of Police for the purpose of determining whether the vehicle was or was not being driven in contravention of section 4.
