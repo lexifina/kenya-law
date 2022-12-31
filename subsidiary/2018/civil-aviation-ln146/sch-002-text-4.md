@@ -1,0 +1,2 @@
+# SECOND SCHEDULE Regulation 49(a), text
+HEADER:6 or 8 | LENGTH:8 | 1ST PACKET :v | LENGTH:8 | 2ND PACKET: v
