@@ -1,0 +1,2 @@
+# hcontainer_1
+PURSUANT to section 15 of the Sixth Schedule to the Constitution as read with section 12 (b) of the Intergovernmental Relations Act, 2012, and further to Legal Notices Nos. 16 and 137 to 183 of 2013 and Legal Notice No. 2 of 2016, the Intergovernmental Relations Technical Committee (IGRTC) approves the delineation of library functions and distribution of libraries between the National Government and County Governments as specified in the First and Second Schedule respectively, with effect from the 1st July, 2019.
