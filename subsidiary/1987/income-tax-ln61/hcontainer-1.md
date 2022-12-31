@@ -1,0 +1,2 @@
+# hcontainer_1
+The Cabinet Secretary responsible for Finance provides that the income of the Union Bank of Switzerland (a company incorporated in Switzerland) in so far as such income represents the repayments being made pursuant to the provisions of a document described as a Loan Agreement dated 24th December, 1984 between the Government of the Republic of Kenya and the Union Bank of Switzerland shall be exempt from tax.
