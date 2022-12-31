@@ -1,0 +1,2 @@
+# hcontainer_1
+The Cabinet Secreteary responsible for Finance provides that all the income tax which accrued in or derived from Kenya on the income earned by the Sogea S.A. (Kenya Branch) under or as a result of the contract executed by the said firm with the Government of Kenya for construction of Ol-Arabel Water Supply Project of Greater Nakuru Water Supply Project (Ol Arabel Pipeline Extension) is exempted from the provisions of the said Act.
