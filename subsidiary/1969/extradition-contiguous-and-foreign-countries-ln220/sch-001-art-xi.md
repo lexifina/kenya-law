@@ -1,0 +1,3 @@
+# Article XI
+If the fugitive has been arrested in Liberia his surrender shall be granted if, upon examination by a competent authority, it appears that the documents furnished by the Government of Kenya contain sufficient prima facie evidence to justify the extradition.
+The authorities of Liberia shall admit as valid evidence records drawn up by the Kenyan authorities of the depositions of witnesses, or copies thereof, and records of conviction or other judicial documents, or copies thereof, provided that the said documents be signed or authenticated by an authority whose competence shall be certified by the seal of a Minister of the Kenya Government.
