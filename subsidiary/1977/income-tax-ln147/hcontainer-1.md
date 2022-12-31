@@ -1,0 +1,2 @@
+# hcontainer_1
+The Cabinet Secretary for Finance and Planning hereby provides that the income of the United States Agency for International Development, in so far as such income represents a Guaranty Fee accrued in or derived from Kenya under the provisions contained in a document described as an Implementation Agreement dated 3rd June, 1975, made between the City Council of Nairobi and the United States Agency for International Development, shall be exempt from tax.
