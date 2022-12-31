@@ -1,0 +1,5 @@
+# hcontainer_1
+The Cabinet Secretary responsible for Finance exempts from income tax, the lumpsum payments received by employees of the Kenya Reinsurance Corporation Limited who opt for voluntary early retirement prior to the 28th February, 2002 under the Sector Reform Programme approved by the Government on the 29th November, 2001:
+Provided that —
+(a) an employee who opts for early retirement shall not be eligible for re-employment with the Kenya Reinsurance Corporation Limited in any capacity or under any terms whatsoever before the expiry of three (3) years from the date on which he or she left service under the scheme;
+(b) the Kenya Reinsurance Corporation Limited shall, in addition to complying with any procedures that the Commissioner of Income Tax may require, furnish the Commissioner in respect of each retiring employee, with the name, the date of retirement from the service of the Kenya Reinsurance Corporation Limited, the personal identification number, the amount paid and a Copy of the agreement with the employee duly signed by the employee.
