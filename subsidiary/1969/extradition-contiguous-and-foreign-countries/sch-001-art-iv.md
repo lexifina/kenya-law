@@ -1,0 +1,3 @@
+# Article IV
+The extradition shall not take place if the person claimed on the part of the Government of Kenya, or the person claimed on the part of the German Government, has already been tried and discharged or punished, or is still under trial, in Germany, or in Kenya, respectively, for the crime for which his extradition is demanded.
+If the person claimed on the part of the Government of Kenya, or if the person claimed on the part of the German Government, should be under examination for any other crime in Germany, or in Kenya, respectively, his extradition shall be deferred until the conclusion of the trial, and the full execution of any punishment awarded to him.
