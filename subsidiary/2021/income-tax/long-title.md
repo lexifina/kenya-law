@@ -1,0 +1,2 @@
+# Long title
+The Cabinet Secretary for National Treasury and Planning directs that the income which accrued in or was derived from Kenya by Japanese companies, Japanese consultants and Japanese employees involved in the projects under the Financing Agreements specified in the second column of the Schedule that were signed on the corresponding dates specified in the second column of the Schedule shall be exempt from income tax to the extent specified in the Financing Agreements.
