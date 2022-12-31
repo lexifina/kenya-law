@@ -1,0 +1,4 @@
+# hcontainer_1
+The Cabinet Secretary responsible for Finance exempts from Income Tax, the lump sum payments received by employees of the Kenya Sugar Authority, who opt for voluntary early retirement prior to the 30th October, 1998, under the Sector Reform Programme, approved by the Government on the 27th July, 1997, subject to the following conditions:
+(a) An employee who opts for early retirement shall not be eligible for re-employment with the Kenya Sugar Authority in any capacity, or under any terms whatsover before the expiry of three (3) years from the date on which he/she left service under the scheme.
+(b) The Kenya Sugar Authority shall, in addition to complying with any procedures that the Commissioner of Income Tax may require, furnish the Commissioner in respect of each retiring employee, with the name, the date of retirement from service of Kenya Sugar Authority, the Amount paid and a copy of the agreement with the employee duly signed by the employee.
