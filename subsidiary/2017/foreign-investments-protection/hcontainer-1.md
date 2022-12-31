@@ -1,0 +1,2 @@
+# hcontainer_1
+IN EXERCISE of the powers conferred by section 8B of the Foreign Investment Protection Act, the Cabinet Secretary for the National Treasury declares that the arrangements specified in the Schedule hereto between the Government of the Republic of Kenya and the Government of Japan for reciprocal promotion and protection of investments in relation to foreign investments entered into on the 28th August, 2016 shall, notwithstanding anything to the contrary in the Act or any other written law, have effect in relation to investment promotion and protection.
