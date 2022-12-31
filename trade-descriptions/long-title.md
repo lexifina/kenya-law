@@ -1,0 +1,2 @@
+# Long title
+An Act of Parliament to prohibit misdescriptions of goods, services, accommodation and facilities provided in the course of trade; to prohibit false or misleading indications as to the price of goods; to confer powers to require information or instructions relating to goods to be marked on or to accompany the goods or to be included in advertisements; and for purposes incidental to and connected with the foregoing
