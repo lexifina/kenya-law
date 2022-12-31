@@ -1,0 +1,6 @@
+# ARTICLE 14
+Management Fees
+(1) Management fees arising in a Contracting State and paid to a resident of the other Contracting State may be taxed in that other State.
+(2) Notwithstanding Article 8, management fees may also be taxed in the State in which they arise and according to the law of that State; but where such management fees are paid to a resident of the other Contracting State who is subject to tax there in respect thereof the tax so charged in the Contracting State in which the management fees arise shall not exceed 12f per cent of the gross amount of the management fees arising there.
+(3) The term "management fees" as used in this Article means payments of any kind to any person, other than to an employee of the person making the payments, in consideration for any services of a managerial, technical or consultancy nature.
+(4) The provisions of paragraphs (1) and (2) of this Article shall not apply if the recipient of the management fees, being a resident of a Contracting State, has in the other Contracting State in which the management fees arise a permanent establishment with which the management fees are effectively connected. In such a case the provisions of Article 8 shall apply.

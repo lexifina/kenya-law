@@ -1,0 +1,3 @@
+# Article 30
+Exchange of Information
+The competent authorities of the Contracting exchange such information (being information which i posal under their respective taxation laws in the norm administration) as is necessary for carrying out the prov Agreement or for the prevention of fraud or the admi statutory provisions against legal avoidance in relation which are the subject of this Agreement. Any info exchanged shall be treated as secret but may be disclose (including a court or administrative body) concerned with collection, enforcement or prosecution in respect of tax the subject of this Agreement. No information shall b which would disclose any trade, business, industrial or secret or any trade process.
