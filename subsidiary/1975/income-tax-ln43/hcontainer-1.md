@@ -1,0 +1,2 @@
+# hcontainer_1
+The Cabinet Secretary for Finance and Planning hereby provides that such part of the income of the Executive Secretary of the African Social Studies Programme as is paid to him in respect of his employment as such and received by him from outside Kenya shall, where such Executive Secretary is not ordinarily resident in Kenya or is ordinarily resident in Kenya solely for the purpose of his employment as such, be exempt from tax.
