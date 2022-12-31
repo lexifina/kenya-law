@@ -1,0 +1,9 @@
+# ARTICLE 4
+Fiscal Domicile
+(1) For the purposes of this Agreement, the term "resident of a Contracting State" means, subject to the provisions of paragraphs (2) and (3) of this Article, any person who, under the law of that State, is liable to taxation therein by reason of his domicile, residence, place of management or any other criterion of a similar nature. The terms "resident of the United Kingdom" and "resident of Kenya" shall be construed accordingly.
+(2) Where by reason of the provisions of paragraph (1) of this Article an individual is a resident of both Contracting States, then, his status shall be determined in accordance with the following rules:
+(a) he shall be deemed to be a resident of the Contracting State in which he has a permanent home available to him. If he has a permanent home available to him in both Contracting States, he shall be deemed to be a resident of the Contracting State with which his personal and economic relations are closest (hereinafter referred to as his centre of vital interests);
+(b) if the Contracting State in which he has his centre of vital interests cannot be determined, or if he has not a permanent home available to him in either Contracting State, he shall be deemed to be a resident of the Contracting State in which he has an habitual abode;
+(c) if he has an habitual abode in both Contracting States or in neither of them, he shall be deemed to be a resident of the Contracting State of which he is a national;
+(d) if he is a national of both Contracting States or of neither of them, the competent authorities shall settle the question by mutual agreement.
+(3) Where by reason of the provisions of paragraph (1) of this Article a person other than an individual is a resident of both Contracting States, then it shall be deemed to be a resident of the Contracting State in which its place of effective management is situated.
