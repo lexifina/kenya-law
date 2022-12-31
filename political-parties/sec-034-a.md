@@ -1,0 +1,2 @@
+# 34A. Vacancy in the Office of the Registrar of Political Parties or the Assistant Registrar
+Whenever a vacancy arises in the Office of the Registrar of Political Parties or the Assistant Registrar, the President shall, with the approval of the National Assembly, appoint the Registrar of Political Parties or the Assistant Registrar from the names of nominees forwarded by the Public Service Commission in accordance with the Sixth Schedule to this Act.
