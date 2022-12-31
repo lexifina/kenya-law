@@ -1,0 +1,3 @@
+# Article XV
+Every article found in the possession of the individual claimed at the time of his arrest, shall, if the competent authority so decide, be seized, in order to be delivered up with his person at the time when the extradition takes place. Such delivery shall not be limited to the property or articles obtained by stealing or by fraudulent bankruptcy, but shall extend to everything that may serve as proof of the crime or offence, and shall take place even when the extradition, after having been granted, cannot be carried out by reason of the escape or death of the individual claimed.
+The rights of third parties with regard to the said property or articles are nevertheless reserved.
