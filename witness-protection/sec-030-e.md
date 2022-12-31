@@ -1,0 +1,4 @@
+# 30E. Prohibition on disclosure without consent
+(1) Subject to section 31(2), a person shall not, without the written consent given by or on behalf of the Agency, publish or disclose to another person the contents of a document, communication or information which the Agency itself has not made public and which has come to the persons knowledge in the course of his duty or association with the Agency under this Act, or, having information which has been published or disclosed without the authority, publish or communicate that information to another person.
+(2) The limitation on disclosure in this section shall not be construed to prevent the disclosure of criminal activity by the Director or staff of the Agency.
+(3) A person who contravenes the provisions of subsection (1) commits an offence and is liable on conviction to imprisonment for a term of not less than ten years.
