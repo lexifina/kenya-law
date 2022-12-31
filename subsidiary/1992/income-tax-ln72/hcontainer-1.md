@@ -1,0 +1,2 @@
+# hcontainer_1
+The Cabinet Secretary responsible for Finance provides that all payments made under the Loan Agreement dated 11th July, 1991 for a total of three million five hundred thousand US dollars (US $3.5m.) between Kwale Cashew Processors Limited as borrower and Messrs. West-deutsche Landesbank (Europa) Financing Services Limited, Ireland and M/s. Chartered WestLB Limited, London as lenders respectively shall be exempt from withholding tax.
