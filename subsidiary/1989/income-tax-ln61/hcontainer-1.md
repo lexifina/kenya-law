@@ -1,0 +1,2 @@
+# hcontainer_1
+The Cabinet Secretary responsible for Finance declares that the arrangements specified in the Schedule hereto, being arrangements made between the Government of the Republic of Kenya and the Government of India in the articles of an agreement signed on the 12th April, 1985, with a view to affording relief from double taxation in relation to income tax and any, taxes of similar character imposed by the laws of India, shall, notwithstanding anything to the contrary in the Act or any other written law, have effect in relation to income tax under the Act.
