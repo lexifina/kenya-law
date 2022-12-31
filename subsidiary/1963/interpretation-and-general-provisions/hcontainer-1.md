@@ -1,0 +1,2 @@
+# hcontainer_1
+IN EXERCISE of the powers conferred by section 47 of the Interpretation and General Provisions Ordinance the Governor hereby declares that, for the purposes of all written laws, the titles of the officers specified in the first column of the Schedule to this Notice shall with effect from 1st September 1963 be replaced by the titles specified in relation thereto in the second column of the said Schedule.
