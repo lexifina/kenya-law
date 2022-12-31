@@ -1,0 +1,2 @@
+# hcontainer_1
+In order to effectively implement the Investment Incentives Agreement entered into between the Government of Kenya and the Government of the United States of America on the 3rd December, 1998, the Cabinet Secretary for the National Treasury directs that the income accrued or derived from Kenya by the Overseas Private Investment Corporation, which is an agency of the Government of the United States of America, shall be exempt from tax.
