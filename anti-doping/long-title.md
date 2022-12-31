@@ -1,0 +1,2 @@
+# Long title
+AN ACT of Parliament to provide for the implementation of the United Nations Educational, Scientific and Cultural Organization Convention Against Doping in Sport; the regulation of sporting activities free from the use of prohibited substances and methods in order to protect the health of athletes; the establishment and management of the Anti-Doping Agency and to provide for the Agency's powers, functions and management and for connected purposes
