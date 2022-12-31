@@ -1,0 +1,2 @@
+# Long title
+An Act of Parliament to provide for the control and management of the public finances of Kenya; for the appointment terms of office, duties and powers of the controller and Auditor-General; for the collection, issue and payment of public moneys; for the audit of public accounts and the protection of public property; for the control of powers of statutory boards and commissions; and for matters connected therewith
