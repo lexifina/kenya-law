@@ -1,0 +1,2 @@
+# Long title
+EXTENSION OF THE PUBLIC ORDER (CURFEW) (CHEPTAIS SUB-COUNTY) ORDER, 2018 [L.N. 123/2018.] IN EXERCISE of the powers conferred by section 8(1) of the Public Order Act, the Cabinet Secretary for Interior and Co-ordination of National Government extends Legal Notice No. 59 of 6th March, 2018 (The Public (Curfew) Order (Cheptais Sub-County) Order, 2018) for thirty (30) days with effect from 6th June, 2018 to 5th July, 2018 between 07:00 p.m. to 6.00 a.m.
