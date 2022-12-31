@@ -1,0 +1,2 @@
+# hcontainer_1
+BODY IN EXERCISE of the powers conferred by section 8B of the Foreign Investment Promotion Act, the Cabinet Secretary for Finance declares that the arrangements specified in the Schedule, between the Government of the Republic of Kenya and the Government of the State of Kuwait, for the reciprocal promotion and protection in relation to foreign investments, entered into on the 12th of November, 2013, shall, despite anything to the contrary in the Act or any other written law, have effect in relation to the promotion and protection of investments
