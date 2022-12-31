@@ -1,0 +1,2 @@
+# Article IV
+In any case where an individual convicted or accused shall have obtained naturalization in either of the two Contracting States after the commission of the crime, such naturalization shall not prevent the search for, arrest, and delivery of the individual. The extradition may, however, be refused if five years have elapsed from the concession of naturalization and the individual has been domiciled, from the concession thereof, in the State to which the application is made.
