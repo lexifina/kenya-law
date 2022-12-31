@@ -1,0 +1,6 @@
+# 13A. Qualifications for appointment of other land Registrars
+(1) A person shall not qualify for appointment as Deputy Chief Land Registrar unless such a person is an Advocate of the High Court of Kenya of not less than ten years' standing, a land surveyor, a land economist or an expert in any other relevant field.
+(2) A person shall not qualify for appointment as a County Land Registrar unless such a person is an Advocate of the High Court of Kenya of not less than five years' standing or an Advocate of the High Court with at least five years' experience in land administration, a land surveyor, a land economist or an expert in any other relevant field.
+(3) A person shall not qualify for appointment as a Land Registrar unless such a person is an Advocate of the High Court of Kenya, a land surveyor, a land economist or an expert in any other relevant field.
+(4) Upon appointment, the Registrar shall take an oath of office in the prescribed form.
+(5) Upon the commencement of this Act, any person holding the position of Chief Land Registrar, and Land Registrars who do not meet the qualifications prescribed in this Act shall be redeployed to other positions and duties within the public service.
