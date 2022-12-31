@@ -1,0 +1,6 @@
+# TABLE 1 — PERMITTED DEFECTS IN WHEAT GRAIN
+Infested | Maximum Limits
+WheatForeign MatterEarth, Sand and StonesBroken GrainsGerminated WheatInsect Damaged WheatHeat Damaged WheatWeather Damaged WheatImmature WheatTotal DefectsWild OatsDaturaDameMixed Groups—Triticum aestivumTriticum durum | Nil2 per cent by mass1 per cent by mass2 per cent by mass5 per cent by mass2 per cent by mass3 per cent by mass10 per cent by mass10 per cent by mass20 percent by mass3 seeds per 0.5 litre2 seeds per 0.5 litre0.5 per cent by mass10 per cent by count on any other groups5 per cent by count on other wheat.
+(3) Any sample exceeding the limits set out in Table 1 for heat damaged wheat, weather damaged wheat, immature wheat, Datura and total defects shall be classified as reject.
+(4) (i) A sample exceeding the limits specified in Table 1 but not exceeding the limits set out in Table 2 and having a mass of less than 67 kg/100 litres or 335 g/0.5 litres shall be classified as undergrade and shall be subject to a mass deduction penalty of 16 per cent of Fair Average Quality, the percentage being the difference between the sum total of the minimum permitted defects as outlined in Table 2.
+(ii) Any wheat samples with defects exceeding the maximum limits specified in Table 2 shall be classified as reject.
