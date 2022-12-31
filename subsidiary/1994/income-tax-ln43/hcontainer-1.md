@@ -1,0 +1,2 @@
+# hcontainer_1
+The Cabinet Secretary for Finance provides that the income of the African Network for the Prevention and Protection Against Child Abuse and Neglect (A.N.P.P.C.A.N.), a non-governmental organization based in Nairobi and dealing with the promotion of the rights and welfare of African children shall, as long as it remains a non-profit making association, be exempt from provisions of the Act.
