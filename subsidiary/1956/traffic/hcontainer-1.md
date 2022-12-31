@@ -1,0 +1,2 @@
+# hcontainer_1
+The Cabinet Secretary for Internal Security and Defence hereby authorizes the erection of the traffic sign shown as No. 11 in the Eighth Schedule to the Traffic Rules, 1953, with the addition thereto of suitable wording, or the placing in a conspicuous position of another sign, indicating that the road is closed to vehicles of a particular type or within specified hours or under specified conditions.
