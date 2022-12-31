@@ -1,0 +1,2 @@
+# hcontainer_1
+IN EXERCISE of the powers conferred by section 10 of the Excise Duty Act (Cap. 472) the Commissioner-General adjusts for inflation the specific rates of excise duty set out in the schedule in accordance with the formula specified in Part I of the First Schedule to the Act, and takes into account the average rate of inflation for the 2021/2022 financial year of six decimal three per centum (6.3%). Legal Notice No. 176 of 2022 is revoked.
