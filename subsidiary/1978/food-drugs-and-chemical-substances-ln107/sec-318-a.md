@@ -1,0 +1,2 @@
+# 318A. Application of the Specifications of the Codex Alimentarius Commission
+Where no specifications are set out in any part of these regulations for the fortification of any food articles, but specifications have been established by the joint Food and Agricultural Organisation and World Health Organization Codex Alimentarius Commission the Specifications of the Codex Alimentarius Commission shall apply.
