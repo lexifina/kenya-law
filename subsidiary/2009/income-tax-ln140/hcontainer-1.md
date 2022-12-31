@@ -1,0 +1,2 @@
+# hcontainer_1
+The Cabinet Secretary responsible for Finance declares that the arrangements specified in the Schedule hereto, between the Government of the Republic of Kenya and the Government of the French Republic for the Avoidance of Double Taxation and the Prevention of Fiscal evasion with Respect to Taxes on Income, entered into on the 4th December, 2007, shall, notwithstanding anything to the contrary in the Income Tax Act or in any other written law, have effect in relation to income tax.
