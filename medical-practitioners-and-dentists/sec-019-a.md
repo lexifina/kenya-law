@@ -1,0 +1,2 @@
+# 19A. Report of convictions
+The court by which a medical practitioner or dentist is convicted of an offence under the Penal Code (Cap. 63) or this Act or any court by which his case is brought by way of appeal against conviction shall report the conviction or the upholding of a conviction to the Council specifying the name of the medical practitioner or dentist, as the case may be, the date of the conviction or judgment on appeal and the offence for which he was convicted.
