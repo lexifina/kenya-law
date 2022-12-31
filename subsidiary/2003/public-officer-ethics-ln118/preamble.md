@@ -1,0 +1,3 @@
+# PREAMBLE
+Public service is a public trust requiring employees to place loyalty to the Constitution, other laws and ethical principles above their own personal interests.
+This Code is intended to establish standards of ethical conduct and behavior for members of the National Security Intelligence Service. This Code contains rules of conduct and ethics to be observed by members of the service so as to maintain public confidence in the integrity of the Service. The Code does not in any way replace the regulations governing the discipline and general conduct of members of the Service. Members must obey those regulations and all other applicable laws.
