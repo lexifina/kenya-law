@@ -1,0 +1,2 @@
+# hcontainer_1
+IN EXERCISE of the powers conferred by regulation 54 of the Kenya Citizenship and Immigration Regulations (Cap. 170), the Cabinet Secretary for Interior and Co-ordination of National Government exempts Nairobi Expressway expatriate workers working with the following companies; Cale Infrastructure Construction Company, Moja Express Company and China Road and Bridge Corporation from payment of work permit fees for a period of two (2) years, from 1st July, 2020 to 30th June, 2022.
