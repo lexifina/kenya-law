@@ -1,0 +1,3 @@
+# para_1
+1. These Rules may be cited as the Pharmacy and Poisons (Sale of Mepacrine) Rules.
+2. Any person who sells mepacrinc tablets containing less than 95.0 per cent or more than 105.0 per cent of 100 milligrams of Mepa-crine Hydrochloride as described in the British Pharmacopoeia, 1958, shall be guilty of an offence and liable to a fine not exceeding five hundred shillings or to imprisonment for a term not exceeding one month, or to both such fine and imprisonment, and in addition to any penalty imposed under this ordinance the court may order any article in respect of which such offence has been committed or which has been used for the commission of such offence to be forfeited.
