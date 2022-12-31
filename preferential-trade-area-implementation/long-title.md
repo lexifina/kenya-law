@@ -1,0 +1,5 @@
+# Long title
+An Act of Parliament to provide for giving effect to certain provisions of the Treaty for the establishment of the Preferential Trade Area for Eastern and Southern Africa States and for connected purposes
+WHEREAS the Treaty for the establishment of the Preferential Trade Area for the Eastern and Southern African States (which is set out in the Schedule to this Act) was signed on the 21st December, 1981, on behalf of the Governments of the People's Republic of Angola, the Republic of Botswana, the Peoples Republic of the Comoros, the Republic of Djibouti, Socialist Ethiopia, the Republic of Kenya, the Kingdom of Lesotho, the Democratic Republic of Madagascar, the Republic of Malawi, Mauritius, the People's Republic of Mozambique, the Republic of the Seychelles, the Somali Democratic Republic, the Kingdom of Swaziland, the United Republic of Tanzania, the Republic of Uganda, the Republic of Zambia and the Republic of Zimbabwe:
+AND WHEREAS it is expedient to make provisions for giving effect to certain provisions contained in the said Treaty.
+NOW THEREFORE BE IT ENACTED by the Parliament of Kenya as follows:—
