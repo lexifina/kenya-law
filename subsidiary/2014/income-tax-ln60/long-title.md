@@ -1,0 +1,2 @@
+# Long title
+The Cabinet Secretary for the National Treasury declares that the arrangements made between the Government of the Republic of Kenya and the Government of the Islamic Republic of Iran in the articles of an agreement signed on the 29th May, 2012 with a view to affording relief from double taxation in relation to income tax and any other taxes of similar character imposed by the laws of Iran, shall, notwithstanding anything to the contrary in the Act or any other written law, have effect in relation to income tax under the Act.
