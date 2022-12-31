@@ -1,0 +1,21 @@
+# hcontainer_1
+IN EXERCISE of the powers conferred by section 4 (1)(ii) of the Societies Act, the Cabinet Secretary responsible for matters relating to Internal Security, by this Order, declares—
+Mungiki Movement,
+Jeshi la Mzee,
+Jeshi La Embakasi,
+Jeshi la King'ole,
+Baghdad Boys,
+Chinkororo,
+Amachuma,
+Banyamulenge,
+Talibans,
+Dallas Muslim Youth,
+Runyenjes Football Club,
+Kaya Bombo Youth,
+Sakina Youth,
+Charo Shutu,
+Kuzacha,
+Kamjeshi,
+Jeshi la Nazir,
+Kosovo Boys,
+to be societies dangerous to the good government of the Republic of Kenya.
