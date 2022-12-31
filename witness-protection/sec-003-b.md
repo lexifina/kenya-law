@@ -1,0 +1,3 @@
+# 3B. Object and purpose of the Agency
+(1) The object and purpose of the Agency is to provide the framework and procedures for giving special protection, on behalf of the State, to persons in possession of important information and who are facing potential risk or intimidation due to their co-operation with prosecution and other law enforcement agencies.
+(2) The nature of the special protection referred to in subsection (1) shall entail the power of the Agency to acquire, store, maintain and control firearms and ammunition and electronic or other necessary equipment, despite the provisions of any other law.
