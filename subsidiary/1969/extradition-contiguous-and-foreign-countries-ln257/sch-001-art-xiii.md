@@ -1,0 +1,2 @@
+# Article XIII
+If the individual claimed by one of the two High Contracting Parties in pursuance of the present Treaty should be also claimed by one or several other powers, on account of other crimes or offences committed upon their respective territories, his extradition shall be granted to that State whose demand is earliest in date; unless any other arrangement should exist between the different Governments to determine the preference, either on account of the gravity of the crime or offence, or for any other reason.
