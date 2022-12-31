@@ -1,0 +1,4 @@
+# para_1
+1. The fees specified in the First, Second, Third, Fourth and Fifth Schedules are prescribed in respect of the several matters therein specified.
+2. The fees specified in the said First and Second Schedules shall be paid to the Director by the owner of the animals in respect of which the services specified in the said Schedules have been rendered, whether or not such services have been rendered at the request of the owner.
+3. The fees specified in the said Third Schedule shall be paid at the Veterinary Stations at Garissa or Lamu before issue of movement permits, except that, in the case of cattle being moved for sale at the abattoir of the Kenya Meat Commission at Mombasa, fees may, with the consent of a veterinary inspector and subject to such directions as he may give, be paid at the abattoir of the Kenya Meat Commission at Mombasa. In all cases fees shall assessed and paid in respect of the numbers of cattle for which each movement permit is issued.
