@@ -1,0 +1,15 @@
+# para_1
+1. These Rules may be cited as the Records Disposal (Courts) Rules.
+2. Any record, book or paper belonging to or being in the custody of the High Court or any court of civil or criminal jurisdiction subordinate thereto, being a record, book or paper described in the first column of the First Schedule to these Rules, may be destroyed by the court or officer having the custody thereof after the lapse of such period (if any) as is specified in relation thereto in the second column of the said Schedule:
+Provided that—
+(i) no record, book or paper which may be required for the trial of an offender still at large, or for the identification of stolen property, shall be destroyed; and
+(ii) no court record shall be destroyed unless the appropriate court register contains a sufficient summary in civil cases of the names of the parties, the nature of the claim and the result of the trial, and in criminal cases of the name of the accused, the nature of the charge and the sentence or order.
+3. Before destroying any record, book or paper, the court or officer desiring to destroy the same shall—
+(a) give at least three months' notice in the Gazette, in the form No. 1 in the Second Schedule to these Rules, of his intention to apply to the Chief Justice for leave to destroy the same, together with a summarized description in the notice of the record, book or paper in question; and
+(b) not earlier than three months after the giving of such notice obtain leave in writing from the Chief Justice to destroy the record, book or paper.
+4. Any exhibit attached to any record of which notice of intended destruction has been given under rule 3 of these Rules shall, of the same is not claimed by the owner thereof before the destruction of the record, be deemed to be part of the record for !he purpose of destruction.
+5. At any time after the expiration of three months from the giving of a notice in the Gazette under rule 3 of these Rules, the Chief Justice may grant leave to destroy any record, book or paper in respect of which such notice was given.
+6. All records, books and papers to be destroyed under these Rules shall be burnt in the presence of a magistrate or a deputy registrar of the High Court, or any other officer authorized by either a magistrate or a deputy registrar who shall—
+(a) make an entry in the appropriate court register in red ink of the letter "D" and the date of destruction against the particulars therein of the case to which each such record, book or paper relates; and
+(b) in respect of records, books or papers destroyed by leave of the Chief Justice under rule 5 of these Rules, submit a certificate to the Chief Justice in the form No. 2 in the Second Schedule to these Rules, giving particulars of the records destroyed.
+7. There shall be kept by the Judicial Department a register in which shall be entered particulars of each record, book or paper destroyed by leave of the Chief Justice granted under rule 5 of these Rules, together with the date of destruction and reference to the certificate submitted under rule 6 (b) of these Rules respecting the same.
