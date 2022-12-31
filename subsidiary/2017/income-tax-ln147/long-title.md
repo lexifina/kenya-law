@@ -1,0 +1,2 @@
+# Long title
+The Cabinet Secretary for the National Treasury declares that the arrangements made between the Government of the Republic of Kenya and the Government of the Republic of India in the articles of a convention set out in the Schedule and signed on the 11th July, 2016 with a view of affording relief from double taxation in relation to income tax and any rates of similar character imposed by the laws of Kenya, shall, notwithstanding anything to the contrary in the Act or any other written law, have effect in relation to income tax under the Act.
