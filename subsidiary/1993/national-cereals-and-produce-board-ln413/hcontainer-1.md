@@ -1,0 +1,2 @@
+# hcontainer_1
+IN EXERCISE of the powers conferred by section 15 (1) of the National Cereals and Produce Board Act, the Cabinet Secretary for Agriculture, Livestock Development and Marketing, after consultation with the Board and such bodies or persons as appear to him to represent the interests of producers generally and after consultation wilt the Cabinet Secretary for Finance, revokes the prices at which the Board may purchase, wheat, maize and seed maize from producers, specified in Legal Notice 104 of 1992.
