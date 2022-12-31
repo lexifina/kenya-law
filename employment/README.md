@@ -1,8 +1,8 @@
 # EMPLOYMENT ACT
 
-Act No. 11 of 2007 · Kenya Law version of 2022-04-22 · <https://new.kenyalaw.org/akn/ke/act/2007/11>
+Act No. 11 of 2007 · Kenya Law version of 2022-12-31 · <https://new.kenyalaw.org/akn/ke/act/2007/11>
 
-Read from the Internet Archive copy https://web.archive.org/web/20260212162930id_/https://new.kenyalaw.org/akn/ke/act/2007/11/eng@2022-04-22.
+Read from the Internet Archive copy https://web.archive.org/web/20260212185607id_/https://new.kenyalaw.org/akn/ke/act/2007/11/eng@2022-12-31.
 
 | File | Provision |
 | --- | --- |
@@ -39,7 +39,7 @@ Read from the Internet Archive copy https://web.archive.org/web/20260212162930id
 | [sec-029-a.md](sec-029-a.md) | 29A. Pre-adoptive leave |
 | [sec-030.md](sec-030.md) | 30. Sick leave |
 | [sec-031.md](sec-031.md) | 31. Housing |
-| [sec-031-a.md](sec-031-a.md) | 31A. Deleted |
+| [sec-031-a.md](sec-031-a.md) | 31A. |
 | [sec-032.md](sec-032.md) | 32. Water |
 | [sec-033.md](sec-033.md) | 33. Food |
 | [sec-034.md](sec-034.md) | 34. Medical attention |
@@ -65,7 +65,7 @@ Read from the Internet Archive copy https://web.archive.org/web/20260212162930id
 | [sec-054.md](sec-054.md) | 54. Complaint to the labour officer or police officer |
 | [sec-055.md](sec-055.md) | 55. Powers of labour officer to cancel and prohibit contracts |
 | [sec-056.md](sec-056.md) | 56. Prohibition of employment of children between thirteen years and sixteen years of age |
-| [sec-057.md](sec-057.md) | 57. Prohibition of written contracts for child between thirteen and sixteen years of age |
+| [sec-057.md](sec-057.md) | 57. Prohibition of written contracts for children between thirteen and sixteen years of age |
 | [sec-058.md](sec-058.md) | 58. Restriction in employing child of between thirteen and sixteen years of age to attend machinery |
 | [sec-059.md](sec-059.md) | 59. Time restriction in employing a child |
 | [sec-060.md](sec-060.md) | 60. Emergencies |
@@ -79,7 +79,7 @@ Read from the Internet Archive copy https://web.archive.org/web/20260212162930id
 | [sec-068.md](sec-068.md) | 68. Debts to which Part applies |
 | [sec-069.md](sec-069.md) | 69. Limitation on amount payable under section 68 |
 | [sec-070.md](sec-070.md) | 70. Role of relevant officer |
-| [sec-071.md](sec-071.md) | 71. Complaint to Industrial Court |
+| [sec-071.md](sec-071.md) | 71. Complaint to Employment and Labour Relations Court |
 | [sec-072.md](sec-072.md) | 72. Transfer of rights and remedies |
 | [sec-073.md](sec-073.md) | 73. Power to obtain information |
 | [sec-074.md](sec-074.md) | 74. Records to be kept by employer |
@@ -90,14 +90,14 @@ Read from the Internet Archive copy https://web.archive.org/web/20260212162930id
 | [sec-079.md](sec-079.md) | 79. Regiser of employees |
 | [sec-080.md](sec-080.md) | 80. Exemptions |
 | [sec-081.md](sec-081.md) | 81. Offence under Part |
-| [sec-083.md](sec-083.md) | 83. Form and attestation |
-| [sec-084.md](sec-084.md) | 84. Requirement before attestation |
-| [sec-085.md](sec-085.md) | 85. Security in foreign contract of service |
-| [sec-086.md](sec-086.md) | 86. Offence to induce person to proceed abroad under informal contract |
-| [sec-087.md](sec-087.md) | 87. Complaint and jurisdiction in cases of dispute between employers and employees |
-| [sec-088.md](sec-088.md) | 88. General penalty and offences under other laws |
-| [sec-089.md](sec-089.md) | 89. Saving of contracts of service made abroad |
-| [sec-090.md](sec-090.md) | 90. Limitations |
-| [sec-091.md](sec-091.md) | 91. Rules |
-| [sec-092.md](sec-092.md) | 92. Repeal of Cap. 226 and savings |
-| [sec-093.md](sec-093.md) | 93. Transitional provisions |
+| [sec-082.md](sec-082.md) | 82. Form and attestation |
+| [sec-083.md](sec-083.md) | 83. Requirement before attestation |
+| [sec-084.md](sec-084.md) | 84. Security in foreign contract of service |
+| [sec-085.md](sec-085.md) | 85. Offence to induce person to proceed abroad under informal contract |
+| [sec-086.md](sec-086.md) | 86. Complaint and jurisdiction in cases of dispute between employers and employees |
+| [sec-087.md](sec-087.md) | 87. General penalty and offences under other laws |
+| [sec-088.md](sec-088.md) | 88. Saving of contracts of service made abroad |
+| [sec-089.md](sec-089.md) | 89. Limitations |
+| [sec-090.md](sec-090.md) | 90. Rules |
+| [sec-091.md](sec-091.md) | 91. |
+| [sec-092.md](sec-092.md) | 92. |
