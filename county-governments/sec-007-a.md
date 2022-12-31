@@ -1,0 +1,4 @@
+# 7A. County Assemblies to be duly constituted at first sitting
+(1) A county assembly shall not be fully and duly constituted for the first sitting after a general election unless all the members provided for under paragraphs (b) and (c) of Article 177(1) of the Constitution have been duly nominated and their names published in the Gazette.
+(2) Sub-section (1) shall not apply where the nomination of a member of a county assembly under paragraphs (b) and (c) of Article 177(1) of the Constitution is the subject of a court order stopping or otherwise pending the nomination of the member.
+(3) Despite sub-section (1), a county assembly shall be deemed to be fully and duly constituted for first sitting notwithstanding the death, on or before the date of the first sitting of the county assembly, of a member nominated under paragraphs (b) and (c) of Article 177(1) of the Constitution.
