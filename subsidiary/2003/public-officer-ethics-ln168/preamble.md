@@ -1,0 +1,3 @@
+# PREAMBLE
+This Code is intended to establish standards of ethical conduct and behaviour for officers and employees of the Central Bank of Kenya and of banks and financial institutions that are state corporations, so as to maintain integrity and impartiality in the provision of services to members of the public.
+The Code does not in any way replace the rules and regulations of the respective banks and institutions governing the discipline and general conduct of officers and employees. The officers and employees to whom the Code applies must obey those rules and regulations and all other applicable laws.
