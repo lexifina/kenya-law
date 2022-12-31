@@ -1,0 +1,2 @@
+# Long title
+AN ACT of Parliament to give effect to Article 25(a) and 29(d) of the Constitution and to the principles of the Convention Against Torture and other Cruel, Inhuman or Degrading Treatment or Punishment; to provide for the prevention, prohibition and punishment of acts of torture and cruel, inhuman or degrading treatment or punishment; reparations to victims of torture and cruel, inhuman or degrading treatment or punishment; and for connected purposes
