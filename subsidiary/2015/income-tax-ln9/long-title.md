@@ -1,0 +1,2 @@
+# Long title
+The Cabinet Secretary for Finance declares that the arrangements made between the Republic of Kenya and the Government of the Republic of Seychelles in the articles of an agreement set out in the Schedule and signed on the 17th March, 2014, with a view of affording relief from double taxation in relation to income tax and any rates of similar character imposed by the laws of Kenya, shall, notwithstanding anything to the contrary in the Act or any other written law, have effect in relation to income tax under the Act.
