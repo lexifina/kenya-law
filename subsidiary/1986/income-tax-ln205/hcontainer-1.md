@@ -1,0 +1,2 @@
+# hcontainer_1
+The Cabinet Secretary responsible for Finance certifies that it is in the public interest that as required by the terms of the agreements concerning the Mwangaza IV Telecommunications and Switching Equipment Project specified in the Schedule, the interest on the loans, credits, the commitment fees, the management fees, and agency fees payable by the Government as principal borrower under these agreements shall be exempt from tax.
