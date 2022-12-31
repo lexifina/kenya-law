@@ -1,0 +1,4 @@
+# 7A. Response by Commissioner
+(1) The Commissioner shall, within thirty days of being served with a memorandum and statement of facts in accordance rule 7 file a response, with the clerk, stating the facts upon which the response is based and specifying any documentary or other evidence that he proposes to adduce at the hearing of the appeal.
+(2) The Commissioner shall, upon filing a response in accordance with paragraph (1), serve a copy of the response together with copies of any documents annexed thereto, upon the appellant.
+(3) Where a local committee is satisfied that, the Commissioner was for any reasonable ground, unable to file the statement of facts with the clerk within the prescribed period, the local committee may extend the time within which the Commissioner shall file a response.
