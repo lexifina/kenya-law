@@ -1,0 +1,5 @@
+# hcontainer_1
+WHEREAS, by section 2 of the Diplomatic Privileges (Extension) Ordinance, it is enacted that the Governor in Council of Ministers may, by Order, provide that any organization to which the section applies, and certain representatives, officers and others of, or connected with, such organization, shall, to the extent specified in the Order, have the immunities and privileges set out in the Schedule to that Ordinance:
+And whereas the Governor in Council of Miinisters has by the Diplomatic Privileges (Extension) (Declared Organizations)(Amendment) Order, 1960, added the name of the Commission for Technical Co-operation in Africa South of the Sahara (hereinafter referred to as "the Commission") to the list of those organizations of which Her Majesty's Government in the United Kingdom and the government or governments of one or more foreign sovereign powers are members:
+Now, therefore, in exercise of the powers conferred by the aforesaid Ordinance, the Government in Council of Ministers hereby makes the following Order:-
+1. This Order may be cited as the Diplomatic Privileges (Commission for Technical Co-operation in Africa South of the Sahara) Order.
