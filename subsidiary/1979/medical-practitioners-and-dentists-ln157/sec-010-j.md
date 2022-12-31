@@ -1,0 +1,2 @@
+# 10J. Varying or setting aside of directions
+A medical practitioner or dentist on whom directions, including any summons, are served and who had no opportunity of objecting to the making of directions may apply to the Committee to vary or set aside the directions, but the Committee shall not do so without first notifying the person who applied for the directions and considering any representations made by him.
