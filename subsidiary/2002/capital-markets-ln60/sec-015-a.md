@@ -1,0 +1,2 @@
+# 15A. Listing statement exceptions
+The Securities Exchange may, in consultation with the Authority, authorize the omission from a listing statement, information whose inclusion would otherwise be required by these Regulations if the Securities Exchange considers that the disclosure of that information would be prejudicial to the interests of the issuer but does not prejudice the interests of investors.
