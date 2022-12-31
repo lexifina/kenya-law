@@ -1,0 +1,2 @@
+# 80C. Collection of information
+A person who, in committing or in instigating, preparing or facilitating the commission of an offence under this Act, holds, collects, generates or transmits information for the use in the commission of an offence under this Act, commits an offence, and is liable, on conviction, to a fine of not less than five million or to imprisonment of a term of not less than five years, or both.
