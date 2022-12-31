@@ -1,0 +1,9 @@
+# ARTICLE 7
+Income from Immovable Property
+(1) Income from immovable property may be taxed in the Contracting State in which such property is situated.
+(2) (a) The term "immovable property" shall, subject to the provisions of subparagraph (b) below be defined in accordance with the law of the Contracting State in which the property in question is situated.
+(b) The term "immovable property" shall in any case include property accessory to immovable property, livestock and equipment used in agriculture and forestry, rights to which the provisions of general law respecting landed property apply, usufruct of immovable property and rights to variable or fixed payments as consideration for the working of, or the right to work, mineral deposits, sources and other natural resources; ships, boats and aircraft shall not be regarded as immovable property.
+(3) The provisions of paragraph (1) of this Article shall apply to income derived from the direct use, letting, or use in any other form of immovable property.
+(4) The provisions of paragraph (1) and (3) of this Article shall also apply to the income from immovable property of an enterprise and to income from immovable property used for the performance of professional services.
+(4) In so far as it has been customary in a Contr according to its law, to determine the profits to be at permanent establishment on the basis of an apportio total profits of the enterprise to its various parts, not graph (2) of this Article shall preclude that Contractin determining the profits to be taxed by such an apportion be customary; the method of apportionment adopted sh be such that the result shall be in accordance with the this Article.
+(5) Notwithstanding the preceding provisions of this Article profits derived by an agricultural, forestry or plantation enterprise shall be dealt with in accordance with the provisions of Article 8.
