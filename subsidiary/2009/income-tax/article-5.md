@@ -1,0 +1,5 @@
+# ARTICLE 5
+1. Profits derived by an enterprise of a Contracting State from the operation of aircraft in international traffic, including income from activities which are incidental of such operation, shall be taxable only in the Contracting State in which the place of effective management of the enterprise is situated.
+2. The provisions of paragraph 1 of this Article shall also apply to a share of the profits from the operation of aircraft in international traffic derived by an enterprise of a Contracting State through participation in a pooled service, in a joint air transport operation or in an international operating agency.
+3. For the purpose of paragraph 1, interest on funds directly connected with the operation of aircraft in international traffic shall be as income from the operation of such aircraft.
+4. Gains from the alienation of aircraft operated in international traffic or movable property pertaining to the operation of such aircraft shall be taxable only in the Contracting State in which the place of effective management of the enterprise is situated.
