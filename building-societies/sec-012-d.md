@@ -1,0 +1,3 @@
+# 12D. Change of name and amalgamation
+(1) If a building society changes its name in accordance with section 46, when the Registrar registers one copy of the resolution under section 46(3) he shall endorse any annual licence in force with the new name of the society.
+(2) Where two or more building societies amalgamate under Part VIII, none of those societies are entitled to any refund of annual licence fees in respect of any unexpired periods of their annual licences, but the Cabinet Secretary for the time being responsible for finance shall issue to the new society an annual licence for the longest of those unexpired periods.
