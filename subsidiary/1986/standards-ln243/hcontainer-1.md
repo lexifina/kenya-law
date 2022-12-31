@@ -1,0 +1,2 @@
+# hcontainer_1
+In ACCORDANCE with section 4(1)(b) of the Standards Act, the Cabinet Secretary for Commerce and Industry has, on the recommendation of the National Standards Council, approved the standards of the Kenya Bureau of Standards in the fields of measurement specified in the Schedule as the standards with which precision instruments, gauges and scientific apparatus may be compared to determine the degree of accuracy of such instruments, gauges and apparatus.
