@@ -1,0 +1,2 @@
+# hcontainer_1
+The Cabinet Secretary responsible for Livestock Development declares all abattoirs, slaughterhouses and slaughter slabs situated in Turkana West District, Mbita District, Suba District, Tharaka North District. Tharaka South District, Baringo North District, Marigat District, Pokot East District, Masalani Town, Kainuk Town, Dadaab Town and Laisamis Town to be slaughterhouses for the purpose of these Regulations, with effect from 1st July, 2012.
