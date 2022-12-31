@@ -1,0 +1,4 @@
+# 6A. Issuing on growth Enterprise Market Segment
+(1) A person who intends to issue securities on a Growth Enterprise Market Segment shall publish a listing statement by making it available to the public or to a section of the public, free of charge at an address in Kenya, for such period prior to listing as prescribed by the Securities Exchange.
+(2) The issuer shall, before the time of publication of the listing statement, obtain approval of the Securities Exchange that the listing statement complies with these Regulations.
+(3) A Securities Exchange shall, at least seven days prior to granting any approval of a listing statement, submit to the Authority a copy of the listing statement it is considering for approval with a confirmation that the listing statement is in compliance with these Regulations.
