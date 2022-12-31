@@ -1,0 +1,19 @@
+# para_1
+1. These Rules may be cited as the Preferential Trade Area Insurance (Motor Vehicles Third Party Risks) Rules, 1989.
+2. In these Rules unless the context otherwise requires—
+"accident" means a happening related to a motor vehicle, causing personal injuries and or material damage and therefore engages the third party liability of the PTA policy order;
+"Council" means the Council of the Bureaux established under Article 15 of the Protocol on the establishment of a Third Party Motor Vehicles Insurance Scheme, and which has as its major role to co-ordinate and supervise the activities of the National Bureaux;
+"insurance policy" means the PTA document issued by the PTA insurer evidencing an agreement to insure and containing the conditions of the agreement concluded whereby the insurer undertakes for a specific fee to indemnify the insured for the losses arising out of the perils and accidents specified in the contract;
+"motor vehicle" means any PTA motor vehicle which is constructed or adopted for the use of carriage of persons or goods by road and includes any trailer or semi-trailer designed to be drawn by such a vehicle;
+"the Protocol" means the Protocol on the establishment of a Third Party Motor Vehicle Insurance Scheme;
+"National Bureaux" means the National Bureaux established under Article 15 of the Protocol on the establishment of a Third party Motor Vehicle Insurance Scheme;
+"PTA" means Preferential Trade Area for Eastern and Southern African States established by Article 2 of the Treaty for the establishment of Preferential Trade Area for Eastern and Southern African States, in these rules referred to as PTA;
+"Yellow card" means the yellow card that shall be issued by the National Bureaux of PTA member states and shall be evidence of a Third Party liability cover obtained in accordance with these regulations or any law, or regulations in force in the PTA country where the accident occurred.
+3. (1) All motorists intending to proceed to PTA member state shall be required before undertaking such a journey to take out an insurance policy with a National Bureaux authorized to undertake that type of policy.
+(2) On taking out the policy of insurance the insured shall be issued by the National Bureaux with a yellow card, which shall be in form A specified in the Schedule.
+4. The yellow card shall be issued for a period commencing not earlier than the date on which liability under the Insurance policy to which it relates commences and ending not earlier than the expiry date of such policy and in all circumstances not for a period longer than one calendar year.
+5. (1) The yellow card shall be carried on all motor vehicles on the left or near side of the motor vehicle in front of the front seat and facing either forward or to the rear side of the road.
+(2) The yellow card shall be carried in a conspicuous and reasonably vertical position behind the glass of the windscreen or rearside window, so that the front of the certificate shall be clearly visible at all times by daylight to a person standing in front of the motor vehicle or to the left or near side thereof.
+6. Each National Bureaux shall on behalf of its member insurers claims arising from accidents caused abroad by holders of the yellow cards it has issued and shall also handle claims arising from accidents caused in its country by holders of yellow cards issued by the National Bureaux of other parties to this protocol.
+7. The Council of the Bureaux shall be responsible for the overall co-ordination and general supervision of all the National Bureaux of the member states who are parties to this protocol in accordance with the provisions of Article 16 of the protocol.
+8. The PTA yellow card shall be removed as soon as it has expired and replaced with a yellow card of current validity.
