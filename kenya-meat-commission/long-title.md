@@ -1,0 +1,2 @@
+# Long title
+An Act of Parliament to establish a commission to purchase cattle and smallstock, and to acquire, establish and operate abattoirs, meat works, cold storage concerns and refrigerating works for the purpose of slaughtering cattle and smallstock, processing by-products, preparing hides and chilling, freezing, canning and storing beef, mutton, poultry and other meat foods for export or for consumption within Kenya, and to confer certain exclusive rights upon the Commission, and for connected purposes
