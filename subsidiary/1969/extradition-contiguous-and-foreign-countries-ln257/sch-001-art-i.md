@@ -1,0 +1,2 @@
+# Article I
+The Government of Kenya engages to deliver up, under the circumstances and on the conditions stipulated in the present Treaty, all persons, and the Government of Spain engages to deliver up, under the like circumstances and conditions, all persons, excepting their own subjects, who, having been charged with, or convicted by the Tribunals of one of the two High Contracting Parties of the crimes or offences enumerated in Article II, committed in the territory of the one party, and who shall be found within the territory of the other.
