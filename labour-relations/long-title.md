@@ -1,0 +1,2 @@
+# Long title
+An Act of Parliament to consolidate the law relating to trade unions and trade disputes, to provide for the registration, regulation, management and democratisation of trade unions and employers organisations or federations, to promote sound labour relations through the protection and promotion of freedom of association, the encouragement of effective collective bargaining and promotion of orderly and expeditious dispute settlement, conducive to social justice and economic development and for connected purposes
