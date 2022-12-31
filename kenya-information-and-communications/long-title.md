@@ -1,0 +1,2 @@
+# Long title
+An Act of Parliament to provide for the establishment of the Communications Commission of Kenya, to facilitate the development of the information and communications sector (including broadcasting, multimedia, telecommunications and postal services) and electronic commerce, to provide for the transfer of the functions, powers, assets and liabilities of the Kenya Posts and Telecommunication Corporation to the Commission, the Telcom Kenya Limited and the Postal Corporation of Kenya, and for connected purposes
