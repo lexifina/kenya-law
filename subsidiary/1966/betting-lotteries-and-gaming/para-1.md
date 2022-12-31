@@ -1,0 +1,3 @@
+# para_1
+1. This Order may be cited as the Betting, Lotteries and Gaming (Remittance of Pool Betting Scheme Tax) Order, and shall come into operation on the 1st January, 1967.
+2. The Permanent Secretary to the Ministry of Home Affairs shall remit directly to the Governments of Tanzania and Uganda (in which countries the Cabinet Secretary is satisfied that arrangements of a reciprocal nature or effect have been made by the legislatures thereof), and not pay into the Consolidated Fund, the sums collected by way of tax on bets made by way of pool betting received in Kenya from those countries respectively, after deduction of the cost of such collection.
