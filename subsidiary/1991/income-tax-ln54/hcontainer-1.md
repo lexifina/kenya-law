@@ -1,0 +1,2 @@
+# hcontainer_1
+The Cabinet Secretary responsible for Finance provides that the contributions made to unregistered provident funds established abroad for the expatriate employees of the Shell Exploration and Production Kenya B.V. incorporated under the laws of the Netherlands and having established a place of business at the Shell BP House, Harambee Avenue, Nairobi, and their subcontractors shall be exempt from the provisions of the Act.
