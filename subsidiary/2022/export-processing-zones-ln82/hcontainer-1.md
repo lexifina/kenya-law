@@ -1,0 +1,2 @@
+# hcontainer_1
+IN EXERCISE of the powers conferred by section 15 (1) of the Export Processing Zones Act, the Cabinet Secretary for Industrialization, Trade and Enterprise Development revokes the declaration of the Export Processing Zones specified in respect of all that parcel of land being L.R. No. Kericho/Manaret S S/1195, measuring approximately 3.798 Hectares or thereabout situate in Bureti, Bomet County.
