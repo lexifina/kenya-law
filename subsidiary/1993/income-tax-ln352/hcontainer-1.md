@@ -1,0 +1,2 @@
+# hcontainer_1
+The Cabinet Secretary responsible for Finance directs that the credit or any income arising out of the Development Credit Agreement dated 30th March, 1993, in various currencies equivalent to forty-four million eight hundred thousand Special Drawing Rights (SDR44,800,000) between the Republic of Kenya and the International Development Association, for use under the Protected Areas and Wildlife Services (PAWS) Project, shall be exempt from the provisions of the Act.
