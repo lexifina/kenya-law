@@ -1,0 +1,7 @@
+# ARTICLE 25
+Non-discrimination
+1. The nationals of a Contracting State shall not be subjected in the other Contracting State to any taxation or any requirement connected therewith, which is other or more burdensome than the taxation and connected requirements to which nationals of the other States in the same circumstances are or may be subjected.
+2. The taxation on a permanent establishment which an enterprise of a Contracting State has in the other Contracting State shall not be less favourably levied in that other State than the taxation levied on enterprises of any of the other States carrying on the same activities.
+3. An enterprise of a Contracting State, the capital of which is wholly or partly owned or controlled, directly or indirectly, by one or more residents of the other Contracting State, shall not be subjected in the first-mentioned State to any taxation or any requirement connected therewith which is other or more burdensome than the taxation and connected requirements to which other similar enterprises of that firstmentioned State are or may be subjected.
+4. Notwithstanding the provisions of paragraphs 1, 2 and 3 of this Article, nothing in this Article shall affect the right of either Contracting State to grant exemption or reduction of tax in accordance with its own laws, regulations or administrative practice to its own nationals and companies.
+5. In this Article the term "taxation" means taxes which are the subject of this Agreement.
