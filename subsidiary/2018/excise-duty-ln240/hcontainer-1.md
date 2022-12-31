@@ -1,0 +1,2 @@
+# hcontainer_1
+IN EXERCISE of the powers conferred by section 8 of the Excise Duty Act (Cap. 472), the Cabinet Secretary for the National Treasury and Planning amends the First Schedule to the Act by decreasing the rate of excise duty for the goods of the Tariff Nos. set out in the first column of the Schedule hereto of the tariff descriptions set out in the second column by four decimal nine four per centum from the rate set out in the third column to the rate set out in the fourth column with effect from the 12th December, 2018.
