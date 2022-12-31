@@ -1,0 +1,12 @@
+# 26A. Unlawful use, etc., of firearms by public officers
+(1) Any public officer who—
+(a) uses any Government firearm which is in his possession or under his control for any unlawful purposes; or
+(b) disposes of any Government firearm or ammunition to any person who is not under his immediate command without lawful authority; or
+(c) receives otherwise than in the course of and for his lawful duty from any person any ammunition; or
+(d) fails to account fully for all ammunition, issued to and used by him,
+shall be guilty of an offence, and liable to imprisonment for a term of not less than seven years and not more than fifteen years and shall, in addition, be automatically dismissed from the public service and, subject to section 113 of the Constitution, forfeit all rights to any pension, gratuity or other payment which may at the date of his conviction have accrued due to him.
+(2) Any person who unlawfully supplies by sale, gift, loan or otherwise to any public officer any Government or other firearm or any ammunition shall be guilty of an offence and liable to imprisonment for a term of not less than seven years and not more than fifteen years and shall, in addition, in the case of a public officer be automatically dismissed from the public service and, subject to section 113 of the Constitution, forfeit all rights to any pension, gratuity or other payment which may at the date of his conviction have accrued due to him.
+(3) It shall not be a defence to a charge under this section that the act constituting the offence alleged was carried out by the accused person upon the orders of any other public officer.
+(4) The burden of proving that the purpose for which the firearm was used was a lawful purpose or, as the case may be, that the disposal of the firearm or ammunition was with lawful authority shall lie upon the person alleging the same, and in any proceedings under this section it shall not be necessary for the prosecution to prove the lack of any such purpose or authority.
+(5) A sentence of imprisonment in respect of an offence under this section shall be served after the conclusion of any other term of imprisonment passed at the same time for any other offence.
+(6) For the purposes of this section the expression "public officer" shall include any member of the Kenya Wildlife Service established under the Wildlife (Conservation and Management) Act (Cap. 376), for the time being in possession of any Government firearm or ammunition and using it under section 57A of that Act.
