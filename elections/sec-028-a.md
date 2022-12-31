@@ -1,0 +1,3 @@
+# 28A. Certification of party membership lists.
+(1) A political party that nominates a person for an election under this Act shall, at least fourteen days before submitting the party membership list to the Commission under section 28(1), submit the party membership list to the Registrar of Political Parties for certification.
+(2) The Registrar shall verify the names contained in the party membership list submitted by a political party under subsection (1) and, where the names are of members of that political party, certify the membership list within seven days after receiving the application under subsection (1).
