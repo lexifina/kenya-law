@@ -1,0 +1,2 @@
+# hcontainer_1
+IN EXERCISE of the powers conferred by section 10 of the Excise Duty Act (Cap. 472) the Commissioner-General adjusts for inflation the specific rates of duty set out in the Schedule hereto in accordance with the formula specified in Part 1 of the First Schedule to the Act and takes into account the average inflation rate for the 2020/2021 financial year of four decimal nine seven per centum (4.97%). Legal Notice No. 194 of 2020 is revoked.
