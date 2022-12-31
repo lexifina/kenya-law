@@ -1,0 +1,2 @@
+# hcontainer_1
+PURSUANT to section 15 of the Sixth Schedule to the Constitution as read together with section 12 (b) of the Intergovernmental Relations Act (Cap. 265F), and further to Legal Notices Nos. 16 and 137 to 183 of 2013, the Intergovernmental Relations Technical Committee delineates the disaster management function between the National Government and County Governments in the manner specified in the Schedule.
