@@ -1,0 +1,5 @@
+# hcontainer_1
+WHEREAS by the Agreement establishing the Preferential Trade Area Re- insurance Company (in this Act referred to as the "Company") which came into force on 23rd November, 1990, the Government of Kenya undertakes to guarantee that all insurance and re-insurance institutions registered or authorized to carry on insurance business in Kenya shall offer to place with the company a minimum of ten per cent of each of their re-insurance cessions, both present and future, including re-insurance cessions in life or any other type of insurance business, and also to ensure that national and foreign establishments engaged in direct insurance activities in Kenya conclude separate re-insurance arrangements for the local risks;
+AND WHEREAS under the said Agreement the Company may accept or decline all or part of such minimum re-insurance cessions offered to be placed with it;
+AND WHEREAS it is expedient to make provisions giving legal effect to articles 20 and 21 of the said Agreement;
+NOW, THEREFORE, BE IT ENACTED by the Parliament of Kenya as follows:—
