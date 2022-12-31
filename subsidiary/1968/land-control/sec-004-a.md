@@ -1,0 +1,3 @@
+# 4A. Decisions of Appeals Boards
+(1) The decision of a Provincial Land Control Appeals Board shall be given to the appellant in duplicate in Form 3 in the Schedule to these Regulations and shall, in every case where the appeal is allowed, accompany the document evidencing the controlled transaction when it is presented for registration.
+(2) The decision of the Central Land Control Appeals Board shall be given to the appellant in duplicate in Form 4 in the Schedule to these Regulations and shall, in every case where the appeal is allowed, accompany the document evidencing the controlled transaction when it is presented for registration.
