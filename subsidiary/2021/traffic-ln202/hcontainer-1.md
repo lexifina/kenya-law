@@ -1,0 +1,2 @@
+# hcontainer_1
+IN EXERCISE of the powers conferred by section 120 of th e Traffic Act, the Cabinet Secretary for Transport, Infrastructure, Housing, Urban Development and Public Worksexemptsthe following vehicles,describedby referenceto Chassis Number, Make and Type as shown in the schedule, from the provisions of section 55(2) of the Traffic Act.
