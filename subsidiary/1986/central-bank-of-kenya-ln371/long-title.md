@@ -1,0 +1,2 @@
+# Long title
+IN EXERCISE of the powers conferred by section 14 (1) of the Central Bank of Kenya Act, I, Daniel Toroitich arap Moi, President and Commander-in-Chief of the Armed Forces of the Republic of Kenya, being satisfied that such a waiver is in the interest and likely to promote the objects of the Central Bank of Kenya, waive the provision of section 14 (1) of the Act to the extent necessary to enable—
