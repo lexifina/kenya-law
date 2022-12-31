@@ -1,0 +1,10 @@
+# SCHEDULE
+WHEREAS the Catholic Association of the Members of the Episcopal Conferences of Eastern Africa, the current proprietors of the Catholic Higher Institute of Eastern Africa situated in the Republic of Kenya, wishes to establish an institution in the name of Catholic University of Eastern Africa;
+AND WHEREAS the said Catholic University of Eastern Africa has applied to the Commission for Higher Education for the grant of a charter in the manner prescribed under the Universities Act;
+AND WHEREAS the Commission for Higher Education has visited and inspected the said institution, and is satisfied that the objects of the Catholic University of Eastern Africa, are consistent with the advancement of university education in Kenya;
+AND WHEREAS the Commission for Higher Education is also satisfied that the Catholic University of Eastern Africa has complied with the provisions of the Act and the Universities (Establishment of Universities) (Standardization, Accreditation and Supervision) Rules (L.N. 56/1989);
+AND WHEREAS the Commission for Higher Education has submitted a draft Charter, the text whereof is annexed hereto, to the Cabinet Secretary for Education on the said institution and the Cabinet Secretary is satisfied that the Catholic University of Eastern Africa, be granted the charter;
+AND WHEREAS the Cabinet Secretary has submitted the Charter to me with recommendations thereon;
+AND WHEREAS I am satisfied that the granting of the Charter will be of benefit to the advancement of university education in Kenya;
+New wherefore, by these presents, be it known that in exercise of the powers conferred upon me by section 12 of the Universities Act (Cap. 210B), I, Daniel Toroitich arap Moi, President, and Commander-in-Chief of the Armed Forces, of the Republic of Kenya, hereby grant the Charter annexed hereto to the Catholic University of Eastern Africa.
+A Charter to provide for the establishment, control, governance and administration of the Catholic University of Eastern Africa, and for connected purposes.
