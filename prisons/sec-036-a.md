@@ -1,0 +1,2 @@
+# 36A. Prisoners detained for terrorist activity, etc., to be kept apart
+The Commissioner shall confine persons who are imprisoned for committing offences under the Prevention of Terrorism Act (Cap. 59B), or for committing serious offences in a separate prison or in separate parts of the same prison in such manner as to prevent, as far as practicable, their seeing or conversing or holding any communication other than with a prisoner convicted of an offence under the Prevention of Terrorism Act (Cap. 59B).
