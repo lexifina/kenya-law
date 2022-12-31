@@ -1,0 +1,8 @@
+# 63B. Central Bank may issue orders after inspection
+(1) If it is found after an inspection under section 63A that the affairs of the building society concerned are being conducted in a manner detrimental to the interests of the members or the interests of the building society, the Central Bank may issue directions to the building society requiring it to take such corrective action as the Central Bank considers to be necessary or to discontinue the harmful practices or procedures.
+(2) The Central Bank may issue directions to a building society generally for the better carrying out of its functions under this Part and in particular, with respect to—
+(a) the standards to be adhered to by a building society in the conduct of its business in Kenya or in any country where a branch or subsidiary of the building society is located; and
+(b) guidelines to be adhered to by building societies in order to maintain a stable and efficient banking and financial system.
+(3) No directions shall be issued under subsections (1) or (2) unless the building society has been given an opportunity to present its views.
+(4) A building society which receives directions under subsections (1) or (2) shall, within the period specified in the directions, comply with the directions and show to the Central Bank that it has done so.
+(5) A person who fails to comply with any direction under this section commits an offence and shall, in addition to the penalty prescribed under section 71, be liable to such additional penalty as may be prescribed, for each day or part thereof during which the offence continues.
