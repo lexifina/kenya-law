@@ -1,0 +1,2 @@
+# Article XV
+If the individual claimed by one of the two Contracting Parties, in conformity with the present Treaty, should be also claimed by another or by other States on account of crimes committed in their territories, his surrender shall, in preference, be granted, according to priority of demand, unless an agreement be made between the Governments which make the requisition, either on account of the gravity of the crimes committed, or for any other reason.

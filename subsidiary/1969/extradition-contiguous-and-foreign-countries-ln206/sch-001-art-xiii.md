@@ -1,0 +1,2 @@
+# Article XIII
+The extradition shall not take place until the expiration of fifteen days after the arrest, and then only if the evidence has been found sufficient, according to the laws of the State to which the demand is addressed, to justify the committal of the prisoner for trial in case the crime had been committed in the territory of that State; or to show that the prisoner is the identical person condemned by the Tribunals of the State which demands him.

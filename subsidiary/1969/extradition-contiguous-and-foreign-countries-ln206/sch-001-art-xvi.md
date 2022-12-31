@@ -1,0 +1,2 @@
+# Article XVI
+Every article found in the possession of the prisoner at the time of his arrest shall be seized, in order to be delivered up with him. Such delivery shall not be limited to the property or articles obtained by the robbery or fraudulent bankruptcy, but shall include everything that may serve as evidence of the crime; and it shall take place even when the extradition, after having been ordered, cannot take effect either on account of the escape or the death of the delinquent.
