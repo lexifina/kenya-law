@@ -1,0 +1,6 @@
+# para_1
+1. This Order may be cited as the Privileges and Immunities (International Planned Parenthood Federation) Order.
+2. The International Planned Parenthood Federation, in this Order referred to as the Organization", being an international non-government and-non-profit making organization with the primary objective of safeguarding sexual and reproductive healthcare and rights of persons, established by a Charter subscribed to by the Government of Kenya and other governments, is hereby declared to he an organization to which section 11 of the Act shall apply.
+3. The Organization shall have the privileges specified in paragraphs 2. 3. 4 and 5 of Part I of the Fourth Schedule to the Act.
+4. Any person who is an employee of the Organization shall, while residing in Kenya and performing duties in the service of the Organization, have the privileges and immunities specified in paragraphs I to 7 of Part III of the Fourth Schedule to the Act.
+Provided that the provisions of this paragraph shall not apply to citizens of Kenya or to citizens or nationals of any country or to any person who is ordinarily resident in Kenya except solely for the purpose of being an employee of. and working exclusively for, the Organization.
