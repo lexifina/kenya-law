@@ -1,0 +1,2 @@
+# Long title
+An Act of Parliament to give effect to Article 53 of the Constitution and other enabling provisions; to promote and regulate free and compulsory basic education; to provide for accreditation, registration, governance and management of institutions of basic education; to provide for the establishment of the National Education Board, the Education Standards and Quality Assurance Commission, and the County Education Board and for connected purposes
