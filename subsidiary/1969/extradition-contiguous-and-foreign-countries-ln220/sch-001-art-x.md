@@ -1,0 +1,7 @@
+# Article X
+If the fugitive has been arrested in Kenya he shall forthwith be brought before a competent magistrate, who is to examine him and to conduct the preliminary investigation of the case, just as if the apprehension had taken place for a crime committed in Kenya.
+In the examinations which they have to make in accordance with the foregoing stipulations, the authorities of Kenya shall admit as valid evidence the sworn depositions or the affirmations of witnesses taken in Liberia, or copies thereof, and likewise the warrants and sentences issued therein, and certificates of, or judicial documents stating the fact of, a conviction, provided the same are authenticated as follows—
+1. A warrant must purport to be signed by a judge, magistrate, or officer of Liberia.
+2. Depositions or affirmations, or the copies thereof, must purport to be certified under the hand of a judge, magistrate, or officer of Liberia, to be the original depositions or affirmations, or to be the true copies thereof, as the case may require.
+3. A certificate of or judicial document stating the fact of a conviction must purport to be certified by a judge, magistrate, or officer of Liberia.
+4. In every case such warrant, deposition, affirmation, copy certificate, or judicial document must be authenticated either by the oath of some witness, or by being sealed with the official seal of the Minister of Justice, or some other Minister of Liberia; but any other mode of authentication for the time being permitted by the law in Kenya may be substituted for the foregoing.
