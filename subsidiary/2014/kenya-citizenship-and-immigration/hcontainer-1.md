@@ -1,0 +1,2 @@
+# hcontainer_1
+IN EXERCISE of the powers conferred by section 25(3) of the Kenya Citizenship and Immigration Act (Cap. 170), the Cabinet Secretary for the Interior and Co-ordination of National Government declares the identity card issued under section 9(1) of the Registration of Persons Act (Cap. 107) to be a travel document for the purposes of travel to the Republic of Rwanda and the Republic of Uganda.
