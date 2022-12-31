@@ -1,0 +1,2 @@
+# hcontainer_1
+The Cabinet Secretary responsible for Finance directs that all payments made under the Lease Hire Purchase Agreement dated the 22nd October, 1990, between Air Kenya Aviation Limited and C.H.S. Aviation Limited, for the hire by Air Kenya Aviation Limited of aircraft Twin Otter DHC 6 Registration 5Y-KEG shall be exempt from payment of withholding tax for a period of two years commencing from the 1st December, 1990.
