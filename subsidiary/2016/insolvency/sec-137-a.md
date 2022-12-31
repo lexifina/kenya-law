@@ -1,0 +1,3 @@
+# 137A. Creditors request for information from a relevant office holder.
+(1) A creditor may request for information relating to the creditor's interest, from a relevant office holder where it is reasonable for the office holder to comply with the request, and that the office holder has not previously provided the information to the interested creditor.
+(2) For the purposes of this regulation, "the relevant office-holder" means the Official Receiver, the bankruptcy trustee, the supervisor of the voluntary arrangement, the administrator, the liquidator or the provisional liquidator, whichever is applicable.
