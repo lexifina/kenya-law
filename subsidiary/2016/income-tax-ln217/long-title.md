@@ -1,0 +1,2 @@
+# Long title
+The Cabinet Secretary for Finance declares that the arrangements made between the Government of the Republic of Kenya and the Government of the Republic of Korea in the articles of the agreement set out in the Schedule and signed on the 7th July, 2014, with a view to affording relief from double taxation in relation to income tax and any rates of similar character imposed by the laws of Kenya, shall, notwithstanding anything to the contrary in the Act or any other written law, have effect in relation to income tax under the Act.
