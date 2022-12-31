@@ -1,0 +1,8 @@
+# A — THE ORGANISATION
+2. The Organisation shall have the legal capacities of a body corporate and, except in so far as in any particular case it has expressly waived its immunity, immunity from suit and legal process.
+No waiver of immunity shall be deemed to extend to any measure of execution.
+3. The Organisation shall have the like inviolability of official archives and premises occupied as offices as is accorded in respect of official archives and premises of an envoy of a foreign sovereign power accredited to Kenya.
+4. The Organisation shall have the like exemption or relief from taxes and rates, other than taxes on the importation of goods, as is accorded to a foreign sovereign power.
+5. The Organisation shall have exemption from taxes on the importation of goods directly imported by the Organisation for its official use in Kenya or for exportation, or on the importation of any publications of the Organisation directly imported by it, such exemption to be subject to compliance with such conditions as the Commissioner of Customs and Excise may prescribe for the protection of the revenue.
+6. The Organisation shall have exemption from prohibitions and restrictions on importation or exportation in the case of goods directly imported or exported by the Organisation for its official use and in the case of any publications of the Organisation directly imported or exported by it.
+7. The Organisation shall have the right to avail itself, for telegraphic communications sent by it and containing only matter intended for publication by the Press or for broadcasting (including communications addressed to or despatched from places outside Kenya) of any reduced rates applicable for the corresponding service in the case of Press telegrams.
