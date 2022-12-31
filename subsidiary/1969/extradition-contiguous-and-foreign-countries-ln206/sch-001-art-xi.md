@@ -1,0 +1,2 @@
+# Article XI
+In the examinations to be made in conformity with the preceding stipulations, the authorities of the State to which the demand is addressed shall admit, as entirely valid evidence, the documents and depositions taken on oath in the other State or copies of them, and likewise the warrants and sentences issued there; provided that such documents are signed or certified by a Judge, Magistrate, or officer of such State, and are authenticated by the oath of some witness, or stamped with the official seal of the Department of Justice or some other Department of State.
