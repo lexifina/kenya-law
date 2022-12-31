@@ -1,0 +1,3 @@
+# 10I. Failure to comply with directions
+(1) Where a party fails to comply with directions given under these Rules, the Committee may, in addition to other powers available to it, before or at the hearing of the complaint dismiss the whole or part of the complaint, or, as the case may be, strike out the whole or part of a respondent's reply and where appropriate, direct that a party be excluded from participating in the hearing.
+(2) The Committee shall not dismiss, strike out or give any directions under subrule (1) unless it has served a notice on the party who has failed to comply with the direction, giving him or her an opportunity to show cause why the Committee should not give directions under subrule (1) of this rule.
