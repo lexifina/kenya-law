@@ -1,0 +1,2 @@
+# hcontainer_1
+PURSUANT to section 15 of the Sixth Schedule to the Constitution as read together with section 12(b) of the Intergovernmental Relations Act, 2012 (Cap. 265F), and further to Article 186(1) and the Fourth Schedule to the Constitution, Legal Notice No. of 137 to 183 of 9th August 2013 and the Summit Directives, the Intergovernmental Relations Technical Committee delineates the cooperative function between the National Government and County Governments in the manner specified in the Schedule.
