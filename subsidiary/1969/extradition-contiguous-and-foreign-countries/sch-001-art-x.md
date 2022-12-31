@@ -1,0 +1,2 @@
+# Article X
+The extradition shall not take place before the expiration of fifteen days from the apprehension, and then only if the evidence be found sufficient, according to the laws of the State applied to, either to justify the committal of the prisoner for trial, in case the crime had been committed in the territory of the said State, or to prove that the prisoner is the identical person convicted by the Courts of the State which makes the requisition.
