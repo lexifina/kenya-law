@@ -1,0 +1,3 @@
+# 16A. Appeals from subordinate
+(1) All appeals from subordinate courts and local tribunals shall be filed within a period of thirty days from the date of the decree or order appealed against in matters in respect of disputes falling within the jurisdiction set out in section 13(2) of the Environment and Land Court Act (Cap. 8D), provided that in computing time within which the appeal is to be instituted, there shall be excluded such time that the subordinate court or tribunal may certify as having been requisite for the preparation and delivery to the appellant of a copy of the decree or order.
+(2) An appeal may be admitted out of time if the appellant satisfies the court that he had a good and sufficient cause for not filing the appeal in time.
