@@ -1,0 +1,2 @@
+# hcontainer_1
+The Cabinet Secretary for Finance and Planning hereby provides that such part of the income of the Regional Director and the Deputy Regional Director of the Christian Children's Fund, Incorporated as is paid to them in respect of their employment as such and received by them from outside Kenya shall, where such Regional Director and Deputy Regional Director are not ordinarily resident in Kenya or are ordinarily resident in Kenya solely for the purposes of their employment as such, be exempt from tax.
