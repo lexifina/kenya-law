@@ -1,0 +1,2 @@
+# Article XVIII
+(Not applicable.)
