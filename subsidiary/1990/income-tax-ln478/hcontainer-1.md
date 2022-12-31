@@ -1,0 +1,2 @@
+# hcontainer_1
+The Cabinet Secretary responsible for Finance provides that all payments made under the Credit Agreement dated 10th September, 1990 for French Francs 130,765,399 (one hundred thirty million, seven hundred and sixty-five thousand, three hundred and ninety-nine) between the Kenya Pipeline Company Limited as borrower and the Syndicate of French bank specified in the Schedule hereto shall be exempt from the provisions of the Act.
