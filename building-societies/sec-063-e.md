@@ -1,0 +1,2 @@
+# 63E. Collection of information by Central Bank of Kenya
+The Central Bank shall collect such data and other information as may be necessary to enable it to maintain supervision and surveillance of the affairs of building societies and the protection of their members and depositors and, for this purpose, may require building societies to submit statistical and other returns on a periodic basis in addition to any other returns required by law.
