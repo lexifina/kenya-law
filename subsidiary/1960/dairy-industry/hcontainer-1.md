@@ -1,0 +1,3 @@
+# hcontainer_1
+1. This Order may be cited as the Dairy Industry (Returns, Reports and Estimates) Distributors) Order.
+2. Every distributor and retailer of milk and other dairy produce in relation to whom and to whose area of distribution or retail, as the case may be, the Act has come into operation shall, when required by the Board in writing, not later than the seventh day of each month, complete and submit to the Board returns in such form as the Board may from me to time require showing the names and addresses of all supplier from whom they received milk or other dairy produce during the previous month, together with the details of the quantities so supplied by each supplier and such other particulars as the Board may require from time to time.
