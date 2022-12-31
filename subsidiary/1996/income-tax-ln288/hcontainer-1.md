@@ -1,0 +1,2 @@
+# hcontainer_1
+The Cabinet Secretary responsible for Finance provides that the income of Acacia Fund Limited consisting of dividends and gains arising from trade in the shares of any of its venture companies, earned during the first ten (10) years of first investment in any of those companies, shall be exempt from tax, subject to compliance with any rules or regulations governing venture capital companies as may be made by the Commissioner of Income Tax.
