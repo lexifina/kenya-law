@@ -1,0 +1,3 @@
+# para_1
+1. This Order may be cited as the Public Order (Curfew) (Mandera County) Order, 2016, and shall come into effect on the 27th October, 2016 to 27th December, 2016 from 6.30 p.m. to 6.30 a.m.
+2. This Order shall apply to all that area comprised in Mandera Town, Omar Jillo, Arabia, Fino, Lafey Kotulo, Elwak and the environs of the said locations extending to twenty (20) kilometers from Kenya/Somalia Border. Every person who resides within the Sub-County shall except under, and in accordance with the terms and conditions of a written permit granted by the respective Deputy County Commissioner for the affected areas, remain indoors in the premises at which they reside or at such other premises as may be authorized.
