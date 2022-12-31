@@ -1,0 +1,2 @@
+# F — GENERAL
+12. The names of the persons specified from time to time in exercise of the powers conferred by subsection (3) of section 2 of the Act as being entitled to the immunities and privileges referred to in this Order shall be set forth in a list compiled and published from time to time showing in regard to each person a reference to the notice prepared under the said subsection (3) and specifying the dates between which the office or employment in question was held.
