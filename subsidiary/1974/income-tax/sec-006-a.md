@@ -1,0 +1,2 @@
+# 6A. Abatement of appeals
+An appeal shall abte in any case where any filing and service fees due in relation to that case have not been paid in full within fourteen days of the appellant having been notified of the total amount of the fees payable by him; and where an appellant is so notified by post then he shal be deemed, until the contrary is proved, to have received notification at the time at which the letter would be delivered in the ordinary course of post.
