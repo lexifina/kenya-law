@@ -1,0 +1,2 @@
+# hcontainer_1
+IN EXERCISE of the powers conferred by section 38 of the Interpretation and General Provisions Act and section 313 of the Merchant Shipping Act 1967, the Minister for Power and Communications hereby delegates to Captain EDWARD MICHAEL GROVES the exercise of all the powers and the performance of the duties (except the power to make rules and regulations and the powers conferred by sections 266, 271, 291 and 313 of that Act) conferred upon or vested in the Minister by the Merchant Shipping Act 1967.
