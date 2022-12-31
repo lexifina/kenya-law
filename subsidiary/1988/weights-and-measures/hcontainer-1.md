@@ -1,0 +1,2 @@
+# hcontainer_1
+In accordance with sections 6, 7, 8, 9 and 10 of the Weights and Measures Act (Cap. 513), the Cabinet Secretary for Commerce orders that for all purposes in Kenya, the definitions in the second column of the Schedule of the corresponding units of measurements in the first column of the Schedule are meanings appearing to the Cabinet Secretary to reproduce in English the International definitions of the units of measurements at the date of this Order.
