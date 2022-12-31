@@ -1,0 +1,2 @@
+# 63A. Inspection by Central Bank
+Notwithstanding the powers vested in the Registrar by this Act, the Central Bank or any person authorized by the Central Bank in writing may, and if so directed by the Cabinet Secretary for the time being responsible for finance shall, cause an inspection to be made of a building society and where such an inspection is made the building society shall furnish all books, accounts, documents, or information to the Central Bank or any person authorized by the Central Bank.
