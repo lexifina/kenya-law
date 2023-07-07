@@ -1,0 +1,2 @@
+# hcontainer_1
+IN EXERCISE of the powers conferred by section 106(2)(a) of the National Police Service Act (Cap. 84) and in view of the serious threat posed to National security public order and safety arising from the disturbances occurring in Turkana, Elgeyo Marakwet, Baringo, West Pokot, Samburu and Laikipia Counties, the Inspector-General, National Police Service makes the following Extension Order—
