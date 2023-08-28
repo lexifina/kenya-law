@@ -1,0 +1,2 @@
+# Long title
+IN EXERCISE of the powers conferred by section 15 (2) of the Export Processing Zones Act (Cap. 517), the Cabinet Secretary for Investments, Trade and Industry revokes* the declaration of the Export Processing Zones specified in respect of all that parcel of land being Land Title No. Mombasa/Block XL VIII/45 (part) measuring approximately 9 acres or thereabout, situated in Mombasa County.
