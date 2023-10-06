@@ -1,0 +1,2 @@
+# 51C. Display of audited balance sheet
+Every licensed stockbroker fund manager and investment bank shall display throughout the year in a conspicuous position in every office and branch in Kenya, copies of its last audited balance sheet and profit and loss statement which shall be in conformity with the minimum financial disclosure requirements prescribed from time to time by the Authority, and shall include a copy of the auditor's report together with full and correct names of all persons who are directors of the licensee.
