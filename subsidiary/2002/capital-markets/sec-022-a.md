@@ -1,0 +1,10 @@
+# 22A. Conducting business through a stock broking agent
+(1) A stockbroker may conduct business through a stockbroking agent provided the stockbroking agent has been contracted in writing to render such services.
+(2) Every stockbroker shall forward to the Authority, on an annual basis, a register of any stockbroking agents contracted pursuant to paragraph (1) and shall notify the Authority of any amendment to the register of agents within five working days of such change.
+(3) A stockbroker shall be responsible for conducting all necessary due diligence to establish the competence, fitness and propriety of any person so appointed as a stockbroking agent, having specific regard to the past experiences and conduct of any such person, in establishing his capacity to facilitate the purchase and sale of securities as an agent of the stockbroker in the best interests of investors.
+(4) A stockbroker shall submit to the Authority for approval the standard form agency agreement they propose to enter into with their stockbroking agents and shall thereafter secure the approval of the Authority prior to amending such agreement.
+(5) A stockbroker shall not appoint as its agent any person already appointed by another stockbroker as its agent:
+Provided that a stockbroker who, at the commencement of this provision, has appointed an agent who acts for more than one stockbroker shall, within six months of the commencement, comply with the requirements of this provision.
+(6) A stockbroking agent shall not handle or deal with clients' funds.
+(7) The stockbroker shall be responsible for ensuring that the stockbroking agent conducts his business efficiently, honestly and fairly with the integrity and professional skills appropriate to the nature and scale of activities and in accordance with the provisions of the Act and Regulations issued thereunder.
+(8) In the event of any misconduct by the stockbroking agent, the stockbroker who appointed the stockbroking agent shall report the misconduct to the Authority within forty-eight hours of the occurrence of the misconduct.
