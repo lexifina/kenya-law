@@ -1,0 +1,2 @@
+# Long title
+An Act of Parliament to consolidate the law relating to national museums and heritage; to provide for the establishment, control, management and development of national museums and the identification, protection, conservation and transmission of the cultural and natural heritage of Kenya; to repeal the Antiquities and Monuments Act and the National Museums Act; and for connected purposes
