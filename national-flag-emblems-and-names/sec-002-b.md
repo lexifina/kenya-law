@@ -1,0 +1,2 @@
+# 2B. Insulting National Anthem, etc., an offence.
+Any person who shows disrespect, in speech, manner or writing, to or with reference to the National Anthem, or to any specified emblem, specified likeness or specified name, or any representation thereof, shall be guilty of an offence and liable to a fine not exceeding five thousand shillings or to imprisonment for a term not exceeding six months, or to both such fine and such imprisonment.
