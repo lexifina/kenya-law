@@ -1,0 +1,2 @@
+# 10A. Property deposited with central depository
+Where a central depository agent deposits any property as a market collateral with a central depository in accordance with its rules, no action, claim or demand, either civil or criminal, in respect of any right, title or interest in such property shall lie, or be commenced or allowed against a central depository or its nominees, notwithstanding any other provision of the law.
