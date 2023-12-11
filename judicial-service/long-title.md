@@ -1,0 +1,2 @@
+# Long title
+An Act of Parliament to make provision for judicial services and administration of the Judiciary; to make further provision with respect to the membership and structure of the Judicial Service Commission; the appointment and removal of judges and the discipline of other judicial officers and staff; to provide for the regulation of the Judiciary Fund and the establishment, powers and functions of the National Council on Administration of Justice, and for connected purposes
