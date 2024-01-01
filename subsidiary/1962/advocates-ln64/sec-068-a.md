@@ -1,0 +1,4 @@
+# 68A. Certificate of costs
+(1) Notwithstanding anything to the contrary in this Order, when the Registrar of the High Court enters final judgment under Order 49, rule 2 of the Civil Procedure Rules (Cap. 21, Sub. Leg.), he may, on application in writing and without the filing or taxation of a bill of costs or of notice to any party, sign a certificate of the costs of the suit calculated in accordance with item 15 of Schedule 6.
+(2) An advocate may, in any case in lieu of taxation, apply in writing for a certificate under this paragraph.
+(3) If the Registrar refuses an application under this paragraph he shall on request certify his refusal in writing to the applicant and the applicant may within fourteen days of receipt of the certificate give notice of objection, whereupon paragraph 11 shall apply.
