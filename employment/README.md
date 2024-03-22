@@ -1,8 +1,8 @@
 # EMPLOYMENT ACT
 
-Act No. 11 of 2007 · Kenya Law version of 2023-07-01 · <https://new.kenyalaw.org/akn/ke/act/2007/11>
+Act No. 11 of 2007 · Kenya Law version of 2024-03-22 · <https://new.kenyalaw.org/akn/ke/act/2007/11>
 
-Read from the Internet Archive copy https://web.archive.org/web/20260212132320id_/https://new.kenyalaw.org/akn/ke/act/2007/11/eng@2023-07-01.
+Read from the Internet Archive copy https://web.archive.org/web/20260212211225id_/https://new.kenyalaw.org/akn/ke/act/2007/11/eng@2024-03-22.
 
 | File | Provision |
 | --- | --- |
@@ -40,8 +40,8 @@ Read from the Internet Archive copy https://web.archive.org/web/20260212132320id
 | [sec-030.md](sec-030.md) | 30. Sick leave |
 | [sec-031.md](sec-031.md) | 31. Housing |
 | [sec-031-a.md](sec-031-a.md) | 31A. |
-| [sec-031-b.md](sec-031-b.md) | 31B. Affordable Housing Levy |
-| [sec-031-c.md](sec-031-c.md) | 31C. Obligations of the employer |
+| [sec-031-b.md](sec-031-b.md) | 31B. |
+| [sec-031-c.md](sec-031-c.md) | 31C. |
 | [sec-032.md](sec-032.md) | 32. Water |
 | [sec-033.md](sec-033.md) | 33. Food |
 | [sec-034.md](sec-034.md) | 34. Medical attention |
