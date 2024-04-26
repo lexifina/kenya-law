@@ -1,0 +1,5 @@
+# 58A. Establishment of Regional Disciplinary Committees
+(1) There are hereby established Disciplinary Committees (in this Part referred to as "Regional Committees") in five representative regions, other than Nairobi, identified by the society.
+(2) Each Regional Disciplinary Committee shall have a jurisdiction concurrent to that of the Disciplinary Committee established under section 57 of the Advocates Act in their respective regions, and shall exercise the same functions and have the same powers and duties set out under this Part or under any other written law.
+(3) Each Regional Committee shall consist of five advocates (other than the Chairman, Vice-Chairman or Secretary of the Society) of not less than ten years' standing, all of whom shall be elected by the various chapters or regional representatives of the Society, who shall hold office for two years and shall be eligible for re-election.
+(4) The provision of this Part shall apply accordingly to the Committee and the Regional Committees, and the two shall be used interchangeably where reference is made to one or in any other written law.
