@@ -1,0 +1,10 @@
+# 22A. Supervision of persons undergoing training
+(1) Every employer carrying out training under this Act shall appoint by name, from among his employees—
+(a) a person responsible for supervising generally the training of persons undergoing training under the provisions of this Act and of any relevant scheme; and
+(b) at every premises or worksite where persons are undergoing training for a period of not less than three months, the employer shall appoint a training master who shall be responsible for the day to day guidance of the persons undergoing training in matters concerning their trade or occupation.
+(2) The Director-General may, by notice to an employer in writing, disapprove the appointment of any training master deemed by him not to be competent for the purpose of this Act, and such notice may specify the nature of the training which the Director-General requires the training master to undertake before his appointment may be re-approved.
+(3) Where twenty-five or more persons are undergoing training in any one premises or worksite, the training master shall devote the whole of his time during normal working hours to the guidance of the persons undergoing training; and where the number of those undergoing training is less than twenty-five, the training master shall devote that proportion of his time to the guidance of the persons undergoing training as that number bears to twenty-five.
+(4) An employer who fails to make any appointment required by subsection (1) of this section, or who fails to ensure that the provisions of subsection (3) of this section are observed shall be guilty of an offence.
+(5) No contract of apprenticeship or indentured learnership shall be registered unless the employer has complied with subsection (1).
+(6) The provisions of subsections (1), (2), (3) and (4) shall apply to contracts of industrial attachment.
+(7) Where the Director-General is satisfied that an employer has a human resource, personnel or training department capable of satisfactory supervision of persons undergoing training within the organisation, the Director-General may exempt the employer from the provisions of subsection (1).
