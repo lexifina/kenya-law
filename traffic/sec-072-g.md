@@ -1,0 +1,20 @@
+# 72G. Offences concerning designated parking places
+(1) Where—
+(a) a vehicle is left in a designated parking place, and any initial charge or excess charge which is thereby incurred is not duly paid; or
+(b) a vehicle is left in a designated parking place and any of the provisions of this Part or of any by-laws made thereunder relating to the manner in which vehicles shall stand in or be driven into or out of parking places is thereby contravened; or
+(c) a vehicle is left in a designated parking place otherwise than as authorized by this Part or by any by-laws made thereunder, the owner of the vehicle and the driver of the vehicle shall each be guilty of an offence and liable to a fine not exceeding five thousand shillings, or in the case of a second or subsequent offence to a fine not exceeding ten thousand shillings:
+Provided that—
+(i) the owner of the vehicle shall not be guilty of an offence if he proves that the vehicle was being driven without his permission; and
+(ii) where the owner of a vehicle has been convicted of an offence under this subsection, the driver of the vehicle shall not be convicted of such an offence in respect of the same act or omission, and, where the driver of a vehicle has been convicted of an offence under this subsection, the owner of the vehicle shall not be convicted of such an offence in respect of the same act or omission.
+(2) In subsection (1), "driver", in relation to a vehicle, means the person who was driving the vehicle at the time it was left in the designated parking place.
+(3) Where, in a prosecution for an offence under this Part, it is proved that the charge which has become due, or any part of that charge, has not been duly paid, the court, in addition to or instead of imposing a penalty in respect of the offence, shall order the payment of the money not paid, and any sum ordered to be so paid shall be recoverable as a penalty.
+(4) Any person who, whether he is the driver of a vehicle or not, contravenes any by-laws made under this Part, otherwise than in the manner specified in subsection (1), shall be guilty of an offence and liable to a fine not exceeding five thousand shillings, or in the case of a second or subsequent offence to a fine not exceeding ten thousand shillings.
+(5) Any person who—
+(a) wilfully damages a parking meter or its case or stand; or
+(b) with intent to defraud, interferes with a parking meter, or operates or attempts to operate a parking meter by the insertion of anything other than a coin of the appropriate denomination; or
+(c) without the authority of the local authority, paints, marks or otherwise disfigures a parking meter or its case or stand; or
+(d) without the authority of the local authority, uses a parking meter or its case or stand for the purpose of advertisement,
+shall be guilty of an offence and liable to imprisonment for a term not exceeding three months or to a fine not exceeding two thousand five hundred shillings, or to both such imprisonment and such fine.
+(6) In a prosecution for an offence under this section, it shall be assumed unless the contrary is shown that any apparatus in or adjacent to a designated parking place, being an apparatus operated by the insertion of coins, is a parking meter of a type approved under section 72B(4).
+(7) Where in a prosecution for an offence under this section of failing to pay an excess charge it is not proved that the excess charge had become due, but it is proved that the initial charge had not been paid, the accused person may be convicted of an offence under this section of failing to pay the initial charge.
+(8) Where a parking meter relating to the space in which a vehicle is left in a parking place indicates that the period for which payment made for the vehicle by the initial charge has expired, and the local authority by whom the parking place is controlled is satisfied that that initial charge was not paid, acceptance by the local authority of payment of the excess charge shall be a bar to prosecution for an offence under this section of failing duly to pay the initial charge.
