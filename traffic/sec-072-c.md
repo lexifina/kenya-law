@@ -1,0 +1,4 @@
+# 72C. Supplemental provisions regarding excess charge
+(1) Where an excess charge has been incurred in respect of a vehicle, an inspector shall attach to the vehicle in a conspicuous position a notice, which shall contain the prescribed particulars.
+(2) Where a notice has been attached to a vehicle under subsection (1), any person (other than the owner or driver of the vehicle or an inspector) who removes the notice, except with the authority of the driver, shall be guilty of an offence and liable to a fine not exceeding ten thousand shillings.
+(3) Where an inspector has attached a notice to a vehicle under subsection (1), the vehicle may remain left in the same space in the parking place for a period of two hours from the time specified in the notice, without becoming liable to pay a further excess charge, but at the end of that period a further excess charge shall become payable.
