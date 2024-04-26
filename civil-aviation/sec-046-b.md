@@ -1,0 +1,3 @@
+# 46B. Prohibited, restricted or danger areas
+(1) Any pilot-in-command of an aircraft flying over or maneuvering within the Kenyan airspace shall adhere to the air routes as established by the Authority and shall avoid those areas designated as prohibited, restricted or danger areas.
+(2) Any aircraft deviating from an established air route or entering a prohibited, restricted or danger area shall be considered as unauthorized operation and pilot-in-command involved in such an unauthorized operation shall take immediate corrective measures to resume the authorized course and shall strictly comply with any special instructions of the competent authorities, including any instruction to land at a designated location.
