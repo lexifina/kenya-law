@@ -1,0 +1,8 @@
+# 4B. Levying of tolls pursuant to agreement
+(1) A person with whom the Cabinet Secretary or a roads agency enters into an agreement pursuant to section 4A shall be entitled to levy toll, and collect moneys payable as toll on such toll road, or portion thereof, for his or her own account during the said period, and may for that purpose erect a toll station or toll stations and facilities in connection therewith, including permanent and movable weighbridges, on the toll road or portion of thereof:
+Provided that the agreement may prescribe alternative arrangements for the levying, collection and administration of tolls and management of toll infrastructure.
+(2) The person referred to in subsection (1) shall only be entitled to levy toll in accordance with the agreement with the Cabinet Secretary or the roads agency and the amount of such toll shall be subject to approval by the Cabinet Secretary:
+Provided that the Cabinet Secretary may prescribe the base toll rate in the agreement and permit the person referred to in subsection (1) to adjust, vary or otherwise revise the toll in accordance with an adjustment mechanism provided in the agreement.
+(3) The Cabinet Secretary shall notify all tolls approved under subsection (2) in the Gazette.
+(4) The person referred to in subsection (1) shall be entitled to appoint toll collectors and station managers in respect of the toll road in respect of which there is an agreement subject to the terms of such agreement.
+(5) The person shall maintain a record of the payment of tolls and submit it to the Cabinet Secretary or road agency, as the case may be, in accordance with the terms of the agreement.
