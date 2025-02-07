@@ -1,0 +1,2 @@
+# hcontainer_1
+IN EXERCISE of the powers conferred by section 15(1) of the Export Processing Zones Act, the Cabinet Secretary for Investments, Trade and Industry, on the recommendation of the Export Processing Zones Authority and in consultation with the Cabinet Secretary to the National Treasury and Economic Planning, declares the land specified in the Schedule hereto to be an export processing zone for purposes of the Act.
