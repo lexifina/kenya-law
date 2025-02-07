@@ -1,0 +1,2 @@
+# Section nn 1
+IN EXERCISE of the powers conferred by section 15(1) of the Export Processing Zones Act, the Cabinet Secretary for Investments, Trade and Industry, on the recommendation of the Export Processing Zones Authority and in consultation with the Cabinet Secretary to the National Treasury and Economic Planning, revokes the declaration* of an export processing zone made in respect of the parcel of land known as Land Reference Naivasha/Moi Ndabi/1152 measuring approximately 3.90 hectares situated in Naivasha, Nakuru County.
