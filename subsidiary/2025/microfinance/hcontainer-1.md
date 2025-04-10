@@ -1,0 +1,2 @@
+# hcontainer_1
+IN EXERCISE of the powers conferred by section 19(3)(b) of the Microfinance Act, the Cabinet Secretary for the National Treasury and Economic Planning exempts Salaam African Bank from the provisions of section 19 (1) of the Act for a period of four (4) years with effect from the 1st January, 2025, in connection with the acquisition and direct and indirect holding of ordinary shares in Salaam Microfinance Bank Limited.
