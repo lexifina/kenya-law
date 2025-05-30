@@ -1,0 +1,3 @@
+# 16J. Reversal of depersonalization
+(1) The Director may reverse the depersonalization of data under regulation 16I where such reversal is necessary for the purpose of preventing, detecting, investigating or prosecuting a specified offence specif ied in the Twelfth Schedule.
+(2) The Director shall keep Advance Passenger Information data or Passenger Name Record data in a database for a period not exceeding five years from the date of receipt of the data where that data is required for the investigation of the commission of a specified offence specified in the Twelfth Schedule or court proceedings.
