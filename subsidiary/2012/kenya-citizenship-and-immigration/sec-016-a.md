@@ -1,0 +1,4 @@
+# 16A. Carriers to submit advance passenger information and passenger name records
+(1) Each carrier entering Kenya its Operator or agent shall submit Advance Passenger Information and Passenger Information and passenger Name Record to the Director in the manner set out in the Tenth Schedule, or an interface control document, within the timeframe specified in the Thirteenth Schedule.
+(2) A carrier or agent shall, before submitting Advance Passenger Name Record data under these Regulation, register with the Director in the form set out in the Fifteen Schedule.
+(3) In this regulation, interface "control document" means the technical document setting out the Advance Passenger Information data and Passenger Name Record data which an aircraft operator has agreed to provide to the Director and manner in which such data is to be provided.
