@@ -1,0 +1,2 @@
+# 16G. Data to be prov ided to control agency on case-by-case basis
+An Immigration Officer shall not give access to Advance Passenger Information or Passenger Name Record data or the result of processing that data to a control agency otherwise than on a case by case basis, and in the case of the automated processing of Advance Passenger Information or Passenger Name Record data, following individual review of the processed data by non-automated means.
