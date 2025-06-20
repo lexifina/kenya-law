@@ -1,0 +1,8 @@
+# 53A. Proceedings for recovery of deductions from employers
+(1) Where an employer, having with the agreement of an employee who is a member of a scheme, made a deduction from the employee's emoluments for remittance to the scheme, fails to remit the deduction within fifteen days of the deduction, the scheme may, after giving such employer not less than seven days' notice, institute proceedings for the recovery of the deduction.
+(2) A notice under subsection (1) shall be in writing and copied to the Authority, and shall:
+(a) require the employer to pay the sum deducted to the scheme within seven days of the notice; and
+(b) inform the employer that if he fails to pay such sum before the expiration of the notice, proceedings for the summary recovery of the sum shall be filed in court without further reference to him.
+(3) Any sum which is the subject of proceedings for summary recovery under this section shall attract a compound interest at the rate of three percent per month.
+(4) Without prejudice to any proceedings instituted under the provisions of this section, a person who refuses or fails to comply with a notice given to him under subsection (1) commits an offence and shall be liable to a fine not exceeding five hundred thousand shillings, or in the case of a natural person, to imprisonment for a term not exceeding three years, or to both.
+(5) Where an offence under subsection (4) is a continuing offence, the person convicted shall, in addition to the penalty prescribed in that subsection be liable to a further fine of one thousand shillings for every day or part thereof during which the offence continues.
