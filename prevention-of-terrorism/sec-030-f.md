@@ -1,0 +1,4 @@
+# 30F. Prohibition from broadcasting.
+(1) Any person who, without authorization from the National Police Service, broadcasts any information which undermines investigations or security operations relating to terrorism commits an offence and is liable on conviction to a term of imprisonment for a term not exceeding three years or to a fine not exceeding five million shillings, or both.
+(2) A person who publishes or broadcasts photographs of victims of a terrorist attack without the consent of the National Police Service and of the victim commits an offence and is liable on conviction to a term of imprisonment for a period not exceed three years or to a fine of five million shillings, or both.
+(3) Notwithstanding subsection (2) any person may publish or broadcast factual information of a general nature to the public.
