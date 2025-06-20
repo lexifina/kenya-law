@@ -1,0 +1,9 @@
+# PREAMBLE
+Recognizing the important role that public benefit organizations play in serving the public good, supporting development, social cohesion and tolerance within society; promoting democracy, respect for the rule of law, and providing accountability mechanisms that can contribute to improved governance;
+Conscious that government, business or public benefit organisations on their own, do not have the capability to meet all the challenges that society faces;
+Cognizant that the public benefit organizations are increasingly involved in complementing the county and national government in all spheres of public service delivery and of the primary role of Government of Kenya as the duty bearer;
+Perceptive that the realization of Kenya's development goals depend on the contribution of not only the public and private sectors, but public benefit organizations as well;
+Recognizing that public benefit organizations, comprises a major economic sector that employs almost half as many people as the public sector;
+Mindful that effective and efficient self-regulation is the basic foundation for an effective working civil society sector and keen to ensure that public benefit organizations maintain high standards of governance, transparency and accountability;
+Observant that the efforts to establish an enabling environment for public benefit organizations have been ongoing and the current legislative framework is in need of revision as it does not provide an adequate regulatory and institutional framework for public benefit organizations;
+Cognizant that laws permitting public benefit organizations to exist and operate freely are indispensable to the full and meaningful implementation of the freedoms of association, expression, and peaceful assembly in the Constitution, as well as increased development effectiveness through better service delivery, and empowerment of Kenyans;
