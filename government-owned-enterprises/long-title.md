@@ -1,0 +1,2 @@
+# Long title
+AN ACT of Parliament to provide for the establishment, control, governance, performance and ownership of Government Owned Enterprises; public service obligations in respect of Government Owned Enterprises; facilitate the reconstitution of existing Government Owned Enterprises into public limited liability companies for the transfer of the assets, liabilities and the business of the Government Owned Enterprises to companies and for connected purposes
