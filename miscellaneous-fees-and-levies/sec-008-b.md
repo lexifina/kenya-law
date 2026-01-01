@@ -1,0 +1,3 @@
+# 8B. Processing fees on duty free motor vehicles
+(1) There shall be a fee to be known as the processing fee on all motor vehicles excluding motorcycles imported or purchased duty free prior to clearance through customs under the Fifth Schedule to the East African Community Customs Management Act, 2004.
+(2) The fee shall be Kenya shillings ten thousand applicable to all motor vehicles excluding motorcycles imported or purchased duty free specified in paragraphs 4, 5, 6, 7, 8, 9, 10 and 11 of Part A, and paragraph 3 and 5 of Part B under the Fifth Schedule to the East African Community Customs Management Act, 2004.
