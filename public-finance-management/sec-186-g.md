@@ -1,0 +1,4 @@
+# 186G. Quarterly and annual financial and non-financial reports
+(1) The accounting officer in a county government, in case of a transfer of a function from the national government to a county government, shall prepare and submit quarterly and annual financial and non-financial reports to the Controller of Budget; the National Treasury and the responsible national government entity.
+(2) The accounting officer in the national government in case of a transfer of a function from a county government to the national government shall prepare and submit quarterly and annual financial and non-financial reports to the Controller of Budget; the County Treasury; and the responsible county government entity.
+(3) The copies of the reports prepared under subsections (1) and (2) shall be submitted to the Senate, the National Assembly, the Auditor General and the respective county assembly in accordance with the Act.
