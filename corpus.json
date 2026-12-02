@@ -1,0 +1,21 @@
+{
+ "corpus": "ke/national/acts",
+ "path": "kenya/national/acts",
+ "acts": 9,
+ "future_branch": "future",
+ "publisher": "Kenya Law (National Council for Law Reporting)",
+ "name": "Kenya",
+ "code": "KE",
+ "language": "en",
+ "coverage": "9 acts, 128 dated versions from 1963-06-12 to 2025-12-11",
+ "history": "in-force",
+ "history_from": "1963-06-12",
+ "record_to": "2026-10-29",
+ "checked_on": "2026-10-29",
+ "record_note": "Publisher: Kenya Law (National Council for Law Reporting).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
+  "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
+ }
+}
